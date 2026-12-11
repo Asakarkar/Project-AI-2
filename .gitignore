@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Local environment and secrets
+.env
+
+# Data and generated artifacts
+datasets/sample/*
+!datasets/sample/.gitkeep
+datasets/raw/*
+!datasets/raw/.gitkeep
+datasets/extracted/*
+!datasets/extracted/.gitkeep
+datasets/fixtures/*
+!datasets/fixtures/.gitkeep
+datasets/processed/*
+!datasets/processed/.gitkeep
+datasets/synthetic/*
+!datasets/synthetic/.gitkeep
+models/cyclegan/*
+!models/cyclegan/.gitkeep
+models/yolo/*
+!models/yolo/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+logs/*
+!logs/.gitkeep
+reports/*
+!reports/.gitkeep
+data/manifests/*
+!data/manifests/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/

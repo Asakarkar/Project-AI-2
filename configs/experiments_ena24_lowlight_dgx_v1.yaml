@@ -1,0 +1,61 @@
+experiment_suite: ena24_lowlight_dgx_v1
+environment:
+  profile: dgx
+  os: linux
+  target_gpu: NVIDIA DGX B200
+  device: "0"
+  workers: 8
+  amp: true
+  min_cuda_major: 8
+  note: >
+    NVIDIA B200 (Blackwell, sm_100) requires PyTorch built with CUDA >= 12.8
+    (or an NVIDIA NGC PyTorch >= 25.02 container) for native kernel support.
+
+reproducibility:
+  seed: 42
+  deterministic: true
+
+model:
+  implementation: ultralytics
+  architecture: yolo11n.yaml
+  pretrained: false
+  image_size: 640
+  batch_size: 32
+  epochs: 50
+  patience: 20
+  save_period: 5
+  close_mosaic: 10
+  val: true
+  plots: true
+
+datasets:
+  real_root: datasets/processed/ena24_detection
+  real_manifest: datasets/processed/ena24_detection/manifest.csv
+  real_data_yaml: datasets/processed/ena24_detection/data.yaml
+  synthetic_overlay_dir: datasets/experiments/ena24_lowlight_v1/synthetic_train
+  visual_audit_csv: datasets/reports/ena24_lowlight_combined_balanced_v1/visual_quality_audit.csv
+  dgx_experiment_dir: datasets/experiments/ena24_lowlight_dgx_v1
+  test_domain_note: >
+    ENA24 test split domain metadata is 'unknown' (1,319 real images);
+    this is NOT a night-only evaluation. Test split is held out from training/tuning.
+
+outputs:
+  report_dir: reports/ena24_lowlight_dgx_v1
+  experiment_a_project: models/yolo/ena24_lowlight_dgx_v1
+  experiment_a_name: exp_a_real_only
+  experiment_b_project: models/yolo/ena24_lowlight_dgx_v1
+  experiment_b_name: exp_b_real_plus_synthetic
+
+experiments:
+  experiment_a_real_only:
+    train_images: 6152
+    synthetic_images: 0
+    val_images: 1318
+    test_images: 1319
+  experiment_b_real_plus_synthetic:
+    train_images: 6172
+    real_train_images: 6152
+    synthetic_images: 20
+    excluded_needs_review_synthetic: 6
+    val_images: 1318
+    test_images: 1319

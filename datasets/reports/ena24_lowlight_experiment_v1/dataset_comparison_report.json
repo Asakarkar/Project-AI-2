@@ -1,0 +1,232 @@
+{
+  "counts": {
+    "experiment_a": {
+      "train_images": 6152,
+      "train_boxes": 6804,
+      "val_images": 1318,
+      "val_boxes": 1481,
+      "test_images": 1319,
+      "test_boxes": 1487
+    },
+    "experiment_b": {
+      "train_images": 6172,
+      "real_train_images": 6152,
+      "synthetic_train_images": 20,
+      "train_boxes": 6830,
+      "synthetic_added_boxes": 26,
+      "val_images": 1318,
+      "val_boxes": 1481,
+      "test_images": 1319,
+      "test_boxes": 1487
+    }
+  },
+  "class_distribution": [
+    {
+      "class_id": 0,
+      "class_name": "Bird",
+      "exp_a_train_boxes": 148,
+      "synthetic_added_boxes": 2,
+      "exp_b_train_boxes": 150,
+      "val_boxes": 34,
+      "test_boxes": 43
+    },
+    {
+      "class_id": 1,
+      "class_name": "Eastern Gray Squirrel",
+      "exp_a_train_boxes": 235,
+      "synthetic_added_boxes": 1,
+      "exp_b_train_boxes": 236,
+      "val_boxes": 35,
+      "test_boxes": 49
+    },
+    {
+      "class_id": 2,
+      "class_name": "Eastern Chipmunk",
+      "exp_a_train_boxes": 216,
+      "synthetic_added_boxes": 1,
+      "exp_b_train_boxes": 217,
+      "val_boxes": 44,
+      "test_boxes": 51
+    },
+    {
+      "class_id": 3,
+      "class_name": "Woodchuck",
+      "exp_a_train_boxes": 144,
+      "synthetic_added_boxes": 1,
+      "exp_b_train_boxes": 145,
+      "val_boxes": 33,
+      "test_boxes": 29
+    },
+    {
+      "class_id": 4,
+      "class_name": "Wild Turkey",
+      "exp_a_train_boxes": 302,
+      "synthetic_added_boxes": 4,
+      "exp_b_train_boxes": 306,
+      "val_boxes": 69,
+      "test_boxes": 56
+    },
+    {
+      "class_id": 5,
+      "class_name": "White_Tailed_Deer",
+      "exp_a_train_boxes": 261,
+      "synthetic_added_boxes": 0,
+      "exp_b_train_boxes": 261,
+      "val_boxes": 51,
+      "test_boxes": 69
+    },
+    {
+      "class_id": 6,
+      "class_name": "Virginia Opossum",
+      "exp_a_train_boxes": 513,
+      "synthetic_added_boxes": 0,
+      "exp_b_train_boxes": 513,
+      "val_boxes": 122,
+      "test_boxes": 90
+    },
+    {
+      "class_id": 7,
+      "class_name": "Eastern Cottontail",
+      "exp_a_train_boxes": 248,
+      "synthetic_added_boxes": 1,
+      "exp_b_train_boxes": 249,
+      "val_boxes": 46,
+      "test_boxes": 46
+    },
+    {
+      "class_id": 8,
+      "class_name": "Human",
+      "exp_a_train_boxes": 0,
+      "synthetic_added_boxes": 0,
+      "exp_b_train_boxes": 0,
+      "val_boxes": 0,
+      "test_boxes": 0
+    },
+    {
+      "class_id": 9,
+      "class_name": "Vehicle",
+      "exp_a_train_boxes": 97,
+      "synthetic_added_boxes": 0,
+      "exp_b_train_boxes": 97,
+      "val_boxes": 19,
+      "test_boxes": 22
+    },
+    {
+      "class_id": 10,
+      "class_name": "Striped Skunk",
+      "exp_a_train_boxes": 213,
+      "synthetic_added_boxes": 0,
+      "exp_b_train_boxes": 213,
+      "val_boxes": 39,
+      "test_boxes": 45
+    },
+    {
+      "class_id": 11,
+      "class_name": "Red Fox",
+      "exp_a_train_boxes": 286,
+      "synthetic_added_boxes": 0,
+      "exp_b_train_boxes": 286,
+      "val_boxes": 65,
+      "test_boxes": 62
+    },
+    {
+      "class_id": 12,
+      "class_name": "Eastern Fox Squirrel",
+      "exp_a_train_boxes": 242,
+      "synthetic_added_boxes": 1,
+      "exp_b_train_boxes": 243,
+      "val_boxes": 47,
+      "test_boxes": 54
+    },
+    {
+      "class_id": 13,
+      "class_name": "Northern Raccoon",
+      "exp_a_train_boxes": 201,
+      "synthetic_added_boxes": 0,
+      "exp_b_train_boxes": 201,
+      "val_boxes": 48,
+      "test_boxes": 43
+    },
+    {
+      "class_id": 14,
+      "class_name": "Grey Fox",
+      "exp_a_train_boxes": 316,
+      "synthetic_added_boxes": 0,
+      "exp_b_train_boxes": 316,
+      "val_boxes": 67,
+      "test_boxes": 55
+    },
+    {
+      "class_id": 15,
+      "class_name": "Horse",
+      "exp_a_train_boxes": 42,
+      "synthetic_added_boxes": 0,
+      "exp_b_train_boxes": 42,
+      "val_boxes": 12,
+      "test_boxes": 9
+    },
+    {
+      "class_id": 16,
+      "class_name": "Dog",
+      "exp_a_train_boxes": 501,
+      "synthetic_added_boxes": 6,
+      "exp_b_train_boxes": 507,
+      "val_boxes": 113,
+      "test_boxes": 112
+    },
+    {
+      "class_id": 17,
+      "class_name": "American Crow",
+      "exp_a_train_boxes": 848,
+      "synthetic_added_boxes": 7,
+      "exp_b_train_boxes": 855,
+      "val_boxes": 216,
+      "test_boxes": 214
+    },
+    {
+      "class_id": 18,
+      "class_name": "Chicken",
+      "exp_a_train_boxes": 509,
+      "synthetic_added_boxes": 1,
+      "exp_b_train_boxes": 510,
+      "val_boxes": 94,
+      "test_boxes": 129
+    },
+    {
+      "class_id": 19,
+      "class_name": "Domestic Cat",
+      "exp_a_train_boxes": 317,
+      "synthetic_added_boxes": 1,
+      "exp_b_train_boxes": 318,
+      "val_boxes": 85,
+      "test_boxes": 80
+    },
+    {
+      "class_id": 20,
+      "class_name": "Coyote",
+      "exp_a_train_boxes": 245,
+      "synthetic_added_boxes": 0,
+      "exp_b_train_boxes": 245,
+      "val_boxes": 47,
+      "test_boxes": 52
+    },
+    {
+      "class_id": 21,
+      "class_name": "Bobcat",
+      "exp_a_train_boxes": 247,
+      "synthetic_added_boxes": 0,
+      "exp_b_train_boxes": 247,
+      "val_boxes": 47,
+      "test_boxes": 39
+    },
+    {
+      "class_id": 22,
+      "class_name": "American Black Bear",
+      "exp_a_train_boxes": 673,
+      "synthetic_added_boxes": 0,
+      "exp_b_train_boxes": 673,
+      "val_boxes": 148,
+      "test_boxes": 138
+    }
+  ]
+}

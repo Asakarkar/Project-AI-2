@@ -1,0 +1,15 @@
+{
+  "train_val_path_overlap_count": 0,
+  "train_test_path_overlap_count": 0,
+  "val_test_path_overlap_count": 0,
+  "train_val_source_id_overlap_count": 0,
+  "train_test_source_id_overlap_count": 0,
+  "real_missing_labels_count": 0,
+  "real_invalid_boxes_count": 0,
+  "synthetic_errors": [],
+  "synthetic_all_from_real_train": true,
+  "synthetic_zero_val_test_leakage": true,
+  "test_split_domain": "unknown",
+  "night_only_evaluation": false,
+  "status": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+  "image_count": 26,
+  "metadata_count": 26,
+  "manifest_count": 26,
+  "reopen_failures": [],
+  "source_sha_mismatches": [],
+  "generated_sha_mismatches": [],
+  "dimension_mismatches": [],
+  "annotation_or_class_mismatches": [],
+  "non_train_or_verified_flags": []
+}

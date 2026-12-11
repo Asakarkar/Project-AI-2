@@ -1,0 +1,1321 @@
+{
+  "total_generated_images": 26,
+  "integrity": {
+    "image_count": 26,
+    "metadata_count": 26,
+    "manifest_count": 26,
+    "reopen_failures": [],
+    "invalid_json": [],
+    "source_sha_mismatches": [],
+    "generated_sha_mismatches": [],
+    "missing_outputs": []
+  },
+  "annotation_checks": {
+    "dimension_mismatches": [],
+    "out_of_bounds_boxes": [],
+    "yolo_label_mismatches": [],
+    "non_train_splits": [],
+    "human_verified_flags": [],
+    "non_pending_reviews": []
+  },
+  "visual_quality_counts": {
+    "PASS": 19,
+    "NEEDS_REVIEW": 7
+  },
+  "species_wise": {
+    "American Crow": {
+      "total": 6,
+      "PASS": 5,
+      "NEEDS_REVIEW": 1,
+      "FAIL": 0
+    },
+    "Bird": {
+      "total": 1,
+      "PASS": 0,
+      "NEEDS_REVIEW": 1,
+      "FAIL": 0
+    },
+    "Bobcat": {
+      "total": 1,
+      "PASS": 0,
+      "NEEDS_REVIEW": 1,
+      "FAIL": 0
+    },
+    "Chicken": {
+      "total": 3,
+      "PASS": 1,
+      "NEEDS_REVIEW": 2,
+      "FAIL": 0
+    },
+    "Dog": {
+      "total": 6,
+      "PASS": 5,
+      "NEEDS_REVIEW": 1,
+      "FAIL": 0
+    },
+    "Domestic Cat": {
+      "total": 1,
+      "PASS": 1,
+      "NEEDS_REVIEW": 0,
+      "FAIL": 0
+    },
+    "Eastern Chipmunk": {
+      "total": 1,
+      "PASS": 1,
+      "NEEDS_REVIEW": 0,
+      "FAIL": 0
+    },
+    "Eastern Cottontail": {
+      "total": 2,
+      "PASS": 1,
+      "NEEDS_REVIEW": 1,
+      "FAIL": 0
+    },
+    "Eastern Fox Squirrel": {
+      "total": 1,
+      "PASS": 1,
+      "NEEDS_REVIEW": 0,
+      "FAIL": 0
+    },
+    "Eastern Gray Squirrel": {
+      "total": 1,
+      "PASS": 1,
+      "NEEDS_REVIEW": 0,
+      "FAIL": 0
+    },
+    "Wild Turkey": {
+      "total": 4,
+      "PASS": 3,
+      "NEEDS_REVIEW": 1,
+      "FAIL": 0
+    },
+    "Woodchuck": {
+      "total": 1,
+      "PASS": 1,
+      "NEEDS_REVIEW": 0,
+      "FAIL": 0
+    }
+  },
+  "samples": [
+    {
+      "generated_image_id": "4629980c6656be0ba06b0f4e",
+      "source_image_id": "6152930b9ce64654f61c6f65",
+      "source_filename": "1044.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\1044.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\4629980c6656be0ba06b0f4e__1044.jpg",
+      "species": [
+        "Eastern Chipmunk"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            1202.528256,
+            1181.128704,
+            1408.741376,
+            1308.1875456
+          ],
+          "class_name": "Eastern Chipmunk",
+          "source_annotation_id": "da418a78-1df9-11ea-b3f5-5cf370671a19",
+          "source_bbox_xywh": [
+            1202.528256,
+            1181.128704,
+            206.21312,
+            127.05884160000001
+          ],
+          "source_class_id": 2,
+          "yolo_class_id": 2
+        }
+      ],
+      "src_mean_luma": 96.95,
+      "gen_mean_luma": 67.64,
+      "src_std_luma": 71.21,
+      "gen_std_luma": 50.03,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "5d2fcb635d8e5ee511fbcd5e",
+      "source_image_id": "fc49698b00993b74e8d40431",
+      "source_filename": "1252.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\1252.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\5d2fcb635d8e5ee511fbcd5e__1252.jpg",
+      "species": [
+        "Woodchuck"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            139.1939584,
+            1160.4986880000001,
+            402.7961344,
+            1296.9434112000001
+          ],
+          "class_name": "Woodchuck",
+          "source_annotation_id": "e10d3218-1df9-11ea-97ba-5cf370671a19",
+          "source_bbox_xywh": [
+            139.1939584,
+            1160.4986880000001,
+            263.602176,
+            136.4447232
+          ],
+          "source_class_id": 3,
+          "yolo_class_id": 3
+        }
+      ],
+      "src_mean_luma": 121.67,
+      "gen_mean_luma": 85.02,
+      "src_std_luma": 70.13,
+      "gen_std_luma": 49.24,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "be6593c8bdb23285692cb58b",
+      "source_image_id": "b9c8083554986fd1f616cb7c",
+      "source_filename": "1472.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\1472.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\be6593c8bdb23285692cb58b__1472.jpg",
+      "species": [
+        "Wild Turkey"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            1939.904512,
+            890.168832,
+            2047.9991808,
+            1122.3168
+          ],
+          "class_name": "Wild Turkey",
+          "source_annotation_id": "e98e7b2e-1df9-11ea-b0a1-5cf370671a19",
+          "source_bbox_xywh": [
+            1939.904512,
+            890.168832,
+            108.0946688,
+            232.147968
+          ],
+          "source_class_id": 4,
+          "yolo_class_id": 4
+        }
+      ],
+      "src_mean_luma": 85.67,
+      "gen_mean_luma": 59.71,
+      "src_std_luma": 64.27,
+      "gen_std_luma": 45.18,
+      "visual_quality": "NEEDS_REVIEW",
+      "review_note": "Small partially occluded Wild Turkey at far right edge; darkens into leaf litter."
+    },
+    {
+      "generated_image_id": "2ec69ae7b8dc0d7d314564ce",
+      "source_image_id": "9b7516549543819f3aa8c610",
+      "source_filename": "1608.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\1608.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\2ec69ae7b8dc0d7d314564ce__1608.jpg",
+      "species": [
+        "Bird"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "box_count": 2,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            562.665472,
+            955.209216,
+            652.9579008000001,
+            1043.1472128
+          ],
+          "class_name": "Bird",
+          "source_annotation_id": "ee8c61ca-1df9-11ea-b35b-5cf370671a19",
+          "source_bbox_xywh": [
+            562.665472,
+            955.209216,
+            90.2924288,
+            87.9379968
+          ],
+          "source_class_id": 0,
+          "yolo_class_id": 0
+        },
+        {
+          "bbox_xyxy": [
+            843.776,
+            969.364992,
+            1018.9152256,
+            1062.5415168
+          ],
+          "class_name": "Bird",
+          "source_annotation_id": "ee8c61cb-1df9-11ea-b7a9-5cf370671a19",
+          "source_bbox_xywh": [
+            843.776,
+            969.364992,
+            175.1392256,
+            93.17652480000001
+          ],
+          "source_class_id": 0,
+          "yolo_class_id": 0
+        }
+      ],
+      "src_mean_luma": 127.81,
+      "gen_mean_luma": 89.32,
+      "src_std_luma": 63.87,
+      "gen_std_luma": 44.93,
+      "visual_quality": "NEEDS_REVIEW",
+      "review_note": "Two small distant Birds on forest floor with low contrast against twigs/leaves."
+    },
+    {
+      "generated_image_id": "66a6707a79f1e475e7fa9562",
+      "source_image_id": "696abe82feaefc60bc103136",
+      "source_filename": "204.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\204.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\66a6707a79f1e475e7fa9562__204.jpg",
+      "species": [
+        "Eastern Gray Squirrel"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            452.06016,
+            927.30852,
+            735.4252799999999,
+            1041.1318800000001
+          ],
+          "class_name": "Eastern Gray Squirrel",
+          "source_annotation_id": "fed7cd66-1df9-11ea-a367-5cf370671a19",
+          "source_bbox_xywh": [
+            452.06016,
+            927.30852,
+            283.36512,
+            113.82336
+          ],
+          "source_class_id": 1,
+          "yolo_class_id": 1
+        }
+      ],
+      "src_mean_luma": 97.73,
+      "gen_mean_luma": 68.18,
+      "src_std_luma": 59.18,
+      "gen_std_luma": 41.56,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "361cae77a2619c76cfd6897d",
+      "source_image_id": "39a773bf2fb58e14722968a2",
+      "source_filename": "5200.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5200.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\361cae77a2619c76cfd6897d__5200.jpg",
+      "species": [
+        "Dog"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            1195.25376,
+            193.18272,
+            1697.25952,
+            1506.4473600000001
+          ],
+          "class_name": "Dog",
+          "source_annotation_id": "73ea13a8-1dfa-11ea-9a65-5cf370671a19",
+          "source_bbox_xywh": [
+            1195.25376,
+            193.18272,
+            502.00576,
+            1313.26464
+          ],
+          "source_class_id": 16,
+          "yolo_class_id": 16
+        }
+      ],
+      "src_mean_luma": 87.72,
+      "gen_mean_luma": 61.18,
+      "src_std_luma": 61.22,
+      "gen_std_luma": 42.99,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "7109f16c034de0a362dec6a7",
+      "source_image_id": "74480c13ed4546f9d0b3a4da",
+      "source_filename": "5248.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5248.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\7109f16c034de0a362dec6a7__5248.jpg",
+      "species": [
+        "Dog"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 2,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            280.53119999999996,
+            91.4706,
+            794.3616,
+            679.6602
+          ],
+          "class_name": "Dog",
+          "source_annotation_id": "756140f4-1dfa-11ea-867d-5cf370671a19",
+          "source_bbox_xywh": [
+            280.53119999999996,
+            91.4706,
+            513.8304,
+            588.1896
+          ],
+          "source_class_id": 16,
+          "yolo_class_id": 16
+        },
+        {
+          "bbox_xyxy": [
+            1485.0624,
+            654.48,
+            1920.0,
+            1048.8528000000001
+          ],
+          "class_name": "Dog",
+          "source_annotation_id": "756140f5-1dfa-11ea-902d-5cf370671a19",
+          "source_bbox_xywh": [
+            1485.0624,
+            654.48,
+            434.93760000000003,
+            394.3728
+          ],
+          "source_class_id": 16,
+          "yolo_class_id": 16
+        }
+      ],
+      "src_mean_luma": 107.09,
+      "gen_mean_luma": 74.79,
+      "src_std_luma": 54.12,
+      "gen_std_luma": 37.98,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "bf2a33ced52d458f435f42b7",
+      "source_image_id": "be561702b435c23131db1f18",
+      "source_filename": "5299.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5299.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\bf2a33ced52d458f435f42b7__5299.jpg",
+      "species": [
+        "Dog"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            511.5456,
+            245.5488,
+            1016.832,
+            626.1948
+          ],
+          "class_name": "Dog",
+          "source_annotation_id": "76ee149c-1dfa-11ea-a427-5cf370671a19",
+          "source_bbox_xywh": [
+            511.5456,
+            245.5488,
+            505.2864,
+            380.64599999999996
+          ],
+          "source_class_id": 16,
+          "yolo_class_id": 16
+        }
+      ],
+      "src_mean_luma": 92.75,
+      "gen_mean_luma": 64.71,
+      "src_std_luma": 64.25,
+      "gen_std_luma": 45.12,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "40f0ac708034d9df88918c93",
+      "source_image_id": "056a46e571965519df4b7a22",
+      "source_filename": "5442.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5442.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\40f0ac708034d9df88918c93__5442.jpg",
+      "species": [
+        "Dog"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            1035.6864,
+            278.9964,
+            1794.4512,
+            1046.9952
+          ],
+          "class_name": "Dog",
+          "source_annotation_id": "7bf3e330-1dfa-11ea-8f89-5cf370671a19",
+          "source_bbox_xywh": [
+            1035.6864,
+            278.9964,
+            758.7647999999999,
+            767.9988000000001
+          ],
+          "source_class_id": 16,
+          "yolo_class_id": 16
+        }
+      ],
+      "src_mean_luma": 84.41,
+      "gen_mean_luma": 58.85,
+      "src_std_luma": 71.22,
+      "gen_std_luma": 50.02,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "4ec7a44c00a27dbe6e58904d",
+      "source_image_id": "066c017cbbb78e68d4630478",
+      "source_filename": "5459.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5459.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\4ec7a44c00a27dbe6e58904d__5459.jpg",
+      "species": [
+        "Dog"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            0.0,
+            691.4457600000001,
+            177.229824,
+            1069.5321600000002
+          ],
+          "class_name": "Dog",
+          "source_annotation_id": "7c882a42-1dfa-11ea-98d2-5cf370671a19",
+          "source_bbox_xywh": [
+            0.0,
+            691.4457600000001,
+            177.229824,
+            378.0864
+          ],
+          "source_class_id": 16,
+          "yolo_class_id": 16
+        }
+      ],
+      "src_mean_luma": 95.64,
+      "gen_mean_luma": 66.7,
+      "src_std_luma": 63.31,
+      "gen_std_luma": 44.45,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "73970012bbab62b3285542c2",
+      "source_image_id": "0c38afb29d5586374c135a59",
+      "source_filename": "5624.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5624.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\73970012bbab62b3285542c2__5624.jpg",
+      "species": [
+        "Dog"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            1267.3536,
+            395.5068,
+            1636.5503999999999,
+            719.6795999999999
+          ],
+          "class_name": "Dog",
+          "source_annotation_id": "81aa963e-1dfa-11ea-966b-5cf370671a19",
+          "source_bbox_xywh": [
+            1267.3536,
+            395.5068,
+            369.1968,
+            324.1728
+          ],
+          "source_class_id": 16,
+          "yolo_class_id": 16
+        }
+      ],
+      "src_mean_luma": 93.3,
+      "gen_mean_luma": 65.09,
+      "src_std_luma": 60.93,
+      "gen_std_luma": 42.78,
+      "visual_quality": "NEEDS_REVIEW",
+      "review_note": "Black Dog in shaded garden; dark coat loses internal detail in shadows."
+    },
+    {
+      "generated_image_id": "1214a6a1bb5d4db281989f98",
+      "source_image_id": "ef67a939b8abdc7a0a6ee11e",
+      "source_filename": "5981.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5981.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\1214a6a1bb5d4db281989f98__5981.jpg",
+      "species": [
+        "Wild Turkey"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 2,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            1086.07488,
+            599.3006399999999,
+            1919.9807999999998,
+            1043.0964
+          ],
+          "class_name": "Wild Turkey",
+          "source_annotation_id": "8cd29b4c-1dfa-11ea-ae7b-5cf370671a19",
+          "source_bbox_xywh": [
+            1086.07488,
+            599.3006399999999,
+            833.9059199999999,
+            443.79576000000003
+          ],
+          "source_class_id": 4,
+          "yolo_class_id": 4
+        },
+        {
+          "bbox_xyxy": [
+            373.40736,
+            635.78952,
+            1048.96128,
+            1032.98868
+          ],
+          "class_name": "Wild Turkey",
+          "source_annotation_id": "8cd29b4d-1dfa-11ea-80d6-5cf370671a19",
+          "source_bbox_xywh": [
+            373.40736,
+            635.78952,
+            675.5539200000001,
+            397.19916
+          ],
+          "source_class_id": 4,
+          "yolo_class_id": 4
+        }
+      ],
+      "src_mean_luma": 90.1,
+      "gen_mean_luma": 62.82,
+      "src_std_luma": 63.74,
+      "gen_std_luma": 44.77,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "9f520067db3178c1dcb07570",
+      "source_image_id": "b09c8a237cd7a77ede3d932e",
+      "source_filename": "5994.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5994.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\9f520067db3178c1dcb07570__5994.jpg",
+      "species": [
+        "Wild Turkey"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            8.2475904,
+            682.5276,
+            705.5263104,
+            1069.28532
+          ],
+          "class_name": "Wild Turkey",
+          "source_annotation_id": "8d287d10-1dfa-11ea-8ef4-5cf370671a19",
+          "source_bbox_xywh": [
+            8.2475904,
+            682.5276,
+            697.27872,
+            386.75772
+          ],
+          "source_class_id": 4,
+          "yolo_class_id": 4
+        }
+      ],
+      "src_mean_luma": 101.55,
+      "gen_mean_luma": 70.87,
+      "src_std_luma": 65.62,
+      "gen_std_luma": 46.08,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "54bbdaa2eb9301eabc857bd7",
+      "source_image_id": "bbab624b7f9f12b325f5b1e2",
+      "source_filename": "6012.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\6012.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\54bbdaa2eb9301eabc857bd7__6012.jpg",
+      "species": [
+        "Wild Turkey"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            40.113984,
+            485.49780000000004,
+            734.8141439999999,
+            1043.74116
+          ],
+          "class_name": "Wild Turkey",
+          "source_annotation_id": "8dc09d52-1dfa-11ea-9bce-5cf370671a19",
+          "source_bbox_xywh": [
+            40.113984,
+            485.49780000000004,
+            694.70016,
+            558.24336
+          ],
+          "source_class_id": 4,
+          "yolo_class_id": 4
+        }
+      ],
+      "src_mean_luma": 94.98,
+      "gen_mean_luma": 66.25,
+      "src_std_luma": 56.89,
+      "gen_std_luma": 39.93,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "3fea08a677896e033ecfc926",
+      "source_image_id": "e29d09cf98921fe949b40834",
+      "source_filename": "6188.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\6188.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\3fea08a677896e033ecfc926__6188.jpg",
+      "species": [
+        "Chicken"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            0.0,
+            768.2687999999999,
+            342.79296,
+            1056.51216
+          ],
+          "class_name": "Chicken",
+          "source_annotation_id": "93254734-1dfa-11ea-9e57-5cf370671a19",
+          "source_bbox_xywh": [
+            0.0,
+            768.2687999999999,
+            342.79296,
+            288.24336
+          ],
+          "source_class_id": 18,
+          "yolo_class_id": 18
+        }
+      ],
+      "src_mean_luma": 93.4,
+      "gen_mean_luma": 65.16,
+      "src_std_luma": 67.83,
+      "gen_std_luma": 47.64,
+      "visual_quality": "NEEDS_REVIEW",
+      "review_note": "Partial Chicken in shadowed bottom-left corner next to dark compost bin."
+    },
+    {
+      "generated_image_id": "7706c0be7e423cf8dc054745",
+      "source_image_id": "b93c8085ca99f978e544a579",
+      "source_filename": "6192.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\6192.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\7706c0be7e423cf8dc054745__6192.jpg",
+      "species": [
+        "Chicken"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            0.0,
+            877.41468,
+            306.08256,
+            1063.2384
+          ],
+          "class_name": "Chicken",
+          "source_annotation_id": "93446bdc-1dfa-11ea-a993-5cf370671a19",
+          "source_bbox_xywh": [
+            0.0,
+            877.41468,
+            306.08256,
+            185.82371999999998
+          ],
+          "source_class_id": 18,
+          "yolo_class_id": 18
+        }
+      ],
+      "src_mean_luma": 88.43,
+      "gen_mean_luma": 61.67,
+      "src_std_luma": 65.44,
+      "gen_std_luma": 45.95,
+      "visual_quality": "NEEDS_REVIEW",
+      "review_note": "Partial Chicken in shadowed bottom-left corner next to dark compost bin."
+    },
+    {
+      "generated_image_id": "67759ab55c7a35b85de2789d",
+      "source_image_id": "4860a4a017c73e94df1c6260",
+      "source_filename": "620.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\620.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\67759ab55c7a35b85de2789d__620.jpg",
+      "species": [
+        "Eastern Fox Squirrel"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            1682.249728,
+            986.433024,
+            1902.258176,
+            1397.32224
+          ],
+          "class_name": "Eastern Fox Squirrel",
+          "source_annotation_id": "937d85e8-1dfa-11ea-aab8-5cf370671a19",
+          "source_bbox_xywh": [
+            1682.249728,
+            986.433024,
+            220.008448,
+            410.88921600000003
+          ],
+          "source_class_id": 12,
+          "yolo_class_id": 12
+        }
+      ],
+      "src_mean_luma": 106.49,
+      "gen_mean_luma": 74.35,
+      "src_std_luma": 58.14,
+      "gen_std_luma": 40.83,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "3acbe9d8cb870d31b99bccfb",
+      "source_image_id": "59c05f5b474a2f494de3080c",
+      "source_filename": "6514.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\6514.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\3acbe9d8cb870d31b99bccfb__6514.jpg",
+      "species": [
+        "Chicken"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            3.88984832,
+            1116.274176,
+            470.67000832,
+            1512.912384
+          ],
+          "class_name": "Chicken",
+          "source_annotation_id": "9d437086-1dfa-11ea-ae8c-5cf370671a19",
+          "source_bbox_xywh": [
+            3.88984832,
+            1116.274176,
+            466.78016,
+            396.638208
+          ],
+          "source_class_id": 18,
+          "yolo_class_id": 18
+        }
+      ],
+      "src_mean_luma": 93.93,
+      "gen_mean_luma": 65.53,
+      "src_std_luma": 83.15,
+      "gen_std_luma": 58.43,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "fe8eaea1a15d06ca2718c0e4",
+      "source_image_id": "e6bb0e64b972b4753457bd4e",
+      "source_filename": "7027.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\7027.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\fe8eaea1a15d06ca2718c0e4__7027.jpg",
+      "species": [
+        "Domestic Cat"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            1086.7199999999998,
+            536.5764,
+            1411.2767999999999,
+            693.4680000000001
+          ],
+          "class_name": "Domestic Cat",
+          "source_annotation_id": "b1e1b32e-1dfa-11ea-ac02-5cf370671a19",
+          "source_bbox_xywh": [
+            1086.7199999999998,
+            536.5764,
+            324.5568,
+            156.8916
+          ],
+          "source_class_id": 19,
+          "yolo_class_id": 19
+        }
+      ],
+      "src_mean_luma": 103.1,
+      "gen_mean_luma": 71.96,
+      "src_std_luma": 55.18,
+      "gen_std_luma": 38.74,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "310b1fb5f1d4624a59a5b43b",
+      "source_image_id": "d4757b21ff211a9fadbf08f7",
+      "source_filename": "7469.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\7469.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\310b1fb5f1d4624a59a5b43b__7469.jpg",
+      "species": [
+        "Bobcat"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            1631.904,
+            649.6848,
+            1799.65248,
+            830.2932
+          ],
+          "class_name": "Bobcat",
+          "source_annotation_id": "c78bdc9a-1dfa-11ea-83b4-5cf370671a19",
+          "source_bbox_xywh": [
+            1631.904,
+            649.6848,
+            167.74848,
+            180.6084
+          ],
+          "source_class_id": 21,
+          "yolo_class_id": 21
+        }
+      ],
+      "src_mean_luma": 106.11,
+      "gen_mean_luma": 74.07,
+      "src_std_luma": 56.97,
+      "gen_std_luma": 40.0,
+      "visual_quality": "NEEDS_REVIEW",
+      "review_note": "Small distant Bobcat camouflaged against trees/leaves."
+    },
+    {
+      "generated_image_id": "174c9d0ce16cfec853617961",
+      "source_image_id": "093c67e7cad2a7864bc19304",
+      "source_filename": "7876.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\7876.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\174c9d0ce16cfec853617961__7876.jpg",
+      "species": [
+        "American Crow"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "box_count": 2,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            1069.850624,
+            920.5217279999999,
+            1175.1124992,
+            998.8472832
+          ],
+          "class_name": "American Crow",
+          "source_annotation_id": "dab81274-1dfa-11ea-961b-5cf370671a19",
+          "source_bbox_xywh": [
+            1069.850624,
+            920.5217279999999,
+            105.2618752,
+            78.3255552
+          ],
+          "source_class_id": 17,
+          "yolo_class_id": 17
+        },
+        {
+          "bbox_xyxy": [
+            549.7856,
+            1343.261184,
+            721.8663424,
+            1453.876992
+          ],
+          "class_name": "American Crow",
+          "source_annotation_id": "dab83964-1dfa-11ea-8381-5cf370671a19",
+          "source_bbox_xywh": [
+            549.7856,
+            1343.261184,
+            172.0807424,
+            110.61580799999999
+          ],
+          "source_class_id": 17,
+          "yolo_class_id": 17
+        }
+      ],
+      "src_mean_luma": 200.25,
+      "gen_mean_luma": 140.22,
+      "src_std_luma": 43.1,
+      "gen_std_luma": 30.32,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "d9648ef0ae425ddb322485ef",
+      "source_image_id": "1344d7413bbe1641e48650a4",
+      "source_filename": "7911.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\7911.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\d9648ef0ae425ddb322485ef__7911.jpg",
+      "species": [
+        "American Crow"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            586.94656,
+            760.060416,
+            690.9851648,
+            909.6316416
+          ],
+          "class_name": "American Crow",
+          "source_annotation_id": "dbb14062-1dfa-11ea-bf14-5cf370671a19",
+          "source_bbox_xywh": [
+            586.94656,
+            760.060416,
+            104.0386048,
+            149.5712256
+          ],
+          "source_class_id": 17,
+          "yolo_class_id": 17
+        }
+      ],
+      "src_mean_luma": 115.62,
+      "gen_mean_luma": 80.73,
+      "src_std_luma": 59.51,
+      "gen_std_luma": 41.86,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "f0cbb34c4b2c931821a007ee",
+      "source_image_id": "779a76d8d278ae79d00d6132",
+      "source_filename": "8154.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\8154.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\f0cbb34c4b2c931821a007ee__8154.jpg",
+      "species": [
+        "American Crow"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            690.1152,
+            372.40668,
+            980.5344,
+            653.9702400000001
+          ],
+          "class_name": "American Crow",
+          "source_annotation_id": "e4f535b6-1dfa-11ea-963e-5cf370671a19",
+          "source_bbox_xywh": [
+            690.1152,
+            372.40668,
+            290.4192,
+            281.56356000000005
+          ],
+          "source_class_id": 17,
+          "yolo_class_id": 17
+        }
+      ],
+      "src_mean_luma": 96.84,
+      "gen_mean_luma": 67.54,
+      "src_std_luma": 48.2,
+      "gen_std_luma": 33.82,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "3f981868be344ceaf8307326",
+      "source_image_id": "b6b80839bc0971a82b5e5181",
+      "source_filename": "8407.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\8407.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\3f981868be344ceaf8307326__8407.jpg",
+      "species": [
+        "American Crow",
+        "Eastern Cottontail"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 2,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            0.0,
+            640.55556,
+            254.99904000000004,
+            920.23992
+          ],
+          "class_name": "American Crow",
+          "source_annotation_id": "ee6d4802-1dfa-11ea-a208-5cf370671a19",
+          "source_bbox_xywh": [
+            0.0,
+            640.55556,
+            254.99904000000004,
+            279.68436
+          ],
+          "source_class_id": 17,
+          "yolo_class_id": 17
+        },
+        {
+          "bbox_xyxy": [
+            1856.1791999999998,
+            315.8352,
+            1919.9961599999997,
+            472.7268
+          ],
+          "class_name": "Eastern Cottontail",
+          "source_annotation_id": "ee6d4803-1dfa-11ea-b871-5cf370671a19",
+          "source_bbox_xywh": [
+            1856.1791999999998,
+            315.8352,
+            63.816959999999995,
+            156.8916
+          ],
+          "source_class_id": 7,
+          "yolo_class_id": 7
+        }
+      ],
+      "src_mean_luma": 95.09,
+      "gen_mean_luma": 66.31,
+      "src_std_luma": 44.94,
+      "gen_std_luma": 31.52,
+      "visual_quality": "NEEDS_REVIEW",
+      "review_note": "Tiny partial Eastern Cottontail at far right edge and dark American Crow on left."
+    },
+    {
+      "generated_image_id": "a8f0c7b6e641b8fc129e6c99",
+      "source_image_id": "e99271455a8d9735613dce07",
+      "source_filename": "8493.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\8493.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\a8f0c7b6e641b8fc129e6c99__8493.jpg",
+      "species": [
+        "American Crow",
+        "Eastern Cottontail"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 3,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            576.24576,
+            423.74232,
+            798.4185600000001,
+            800.2368
+          ],
+          "class_name": "American Crow",
+          "source_annotation_id": "f127227a-1dfa-11ea-9afb-5cf370671a19",
+          "source_bbox_xywh": [
+            576.24576,
+            423.74232,
+            222.1728,
+            376.49448
+          ],
+          "source_class_id": 17,
+          "yolo_class_id": 17
+        },
+        {
+          "bbox_xyxy": [
+            955.4304,
+            859.95,
+            1205.7408,
+            1063.53
+          ],
+          "class_name": "Eastern Cottontail",
+          "source_annotation_id": "f127227b-1dfa-11ea-8233-5cf370671a19",
+          "source_bbox_xywh": [
+            955.4304,
+            859.95,
+            250.31040000000002,
+            203.58
+          ],
+          "source_class_id": 7,
+          "yolo_class_id": 7
+        },
+        {
+          "bbox_xyxy": [
+            157.231488,
+            251.67455999999999,
+            304.540032,
+            518.5889999999999
+          ],
+          "class_name": "American Crow",
+          "source_annotation_id": "f127227c-1dfa-11ea-bc0b-5cf370671a19",
+          "source_bbox_xywh": [
+            157.231488,
+            251.67455999999999,
+            147.308544,
+            266.91444
+          ],
+          "source_class_id": 17,
+          "yolo_class_id": 17
+        }
+      ],
+      "src_mean_luma": 102.5,
+      "gen_mean_luma": 71.52,
+      "src_std_luma": 52.93,
+      "gen_std_luma": 37.15,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    },
+    {
+      "generated_image_id": "e2e8d9b341984ca5110cc2aa",
+      "source_image_id": "34ae46149b968b487863ba3a",
+      "source_filename": "8546.jpg",
+      "source_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\8546.jpg",
+      "generated_image_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_sim_v1\\images\\e2e8d9b341984ca5110cc2aa__8546.jpg",
+      "species": [
+        "American Crow"
+      ],
+      "intensity": 0.35,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "box_count": 1,
+      "source_annotations": [
+        {
+          "bbox_xyxy": [
+            1410.5491200000001,
+            504.58248000000003,
+            1701.0950400000002,
+            959.1004800000001
+          ],
+          "class_name": "American Crow",
+          "source_annotation_id": "f2d1c498-1dfa-11ea-8eb5-5cf370671a19",
+          "source_bbox_xywh": [
+            1410.5491200000001,
+            504.58248000000003,
+            290.54591999999997,
+            454.51800000000003
+          ],
+          "source_class_id": 17,
+          "yolo_class_id": 17
+        }
+      ],
+      "src_mean_luma": 100.81,
+      "gen_mean_luma": 70.33,
+      "src_std_luma": 49.88,
+      "gen_std_luma": 34.99,
+      "visual_quality": "PASS",
+      "review_note": "Clear animal visibility and tight bounding-box alignment."
+    }
+  ]
+}

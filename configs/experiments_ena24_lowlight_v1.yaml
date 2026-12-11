@@ -1,0 +1,45 @@
+experiment_suite: ena24_lowlight_controlled_v1
+environment:
+  python: 3.14.6
+  torch: 2.14.1+cpu
+  cuda_available: false
+  device: cpu
+reproducibility:
+  seed: 42
+  deterministic: true
+model:
+  implementation: ultralytics
+  architecture: yolo11n.yaml
+  pretrained: false
+  image_size: 640
+  batch_size: 8
+  epochs: 20
+  workers: 2
+  amp: false
+datasets:
+  real_root: d:\Aditya Sakarkar\Project\AI_2\New folder\datasets\processed\ena24_detection
+  real_manifest: d:\Aditya Sakarkar\Project\AI_2\New folder\datasets\processed\ena24_detection\manifest.csv
+  synthetic_source_dir: d:\Aditya Sakarkar\Project\AI_2\New folder\datasets\synthetic\ena24_lowlight_combined_balanced_v1
+  visual_audit_csv: d:\Aditya Sakarkar\Project\AI_2\New folder\datasets\reports\ena24_lowlight_combined_balanced_v1\visual_quality_audit.csv
+  validation_split: d:\Aditya Sakarkar\Project\AI_2\New folder\datasets\experiments\ena24_lowlight_v1\splits\val_real.txt
+  test_split: d:\Aditya Sakarkar\Project\AI_2\New folder\datasets\experiments\ena24_lowlight_v1\splits\test_real.txt
+  test_domain_note: ENA24 test split domain metadata is 'unknown' (1,319 real images);
+    this is NOT a night-only evaluation. Test split is recorded only and must not
+    be used for tuning.
+experiments:
+  experiment_a_real_only:
+    name: exp_a_real_only
+    data_yaml: d:\Aditya Sakarkar\Project\AI_2\New folder\datasets\experiments\ena24_lowlight_v1\data_exp_a.yaml
+    train_images: 6152
+    synthetic_images: 0
+    val_images: 1318
+    test_images: 1319
+  experiment_b_real_plus_synthetic:
+    name: exp_b_real_plus_synthetic
+    data_yaml: d:\Aditya Sakarkar\Project\AI_2\New folder\datasets\experiments\ena24_lowlight_v1\data_exp_b.yaml
+    train_images: 6172
+    real_train_images: 6152
+    synthetic_images: 20
+    excluded_needs_review_synthetic: 6
+    val_images: 1318
+    test_images: 1319

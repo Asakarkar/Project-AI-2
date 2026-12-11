@@ -1,0 +1,21 @@
+experiments:
+  output_dir: reports
+  ratios:
+    - name: real_only
+      synthetic_ratio: 0.0
+    - name: synthetic_25pct
+      synthetic_ratio: 0.25
+    - name: synthetic_50pct
+      synthetic_ratio: 0.5
+    - name: synthetic_100pct
+      synthetic_ratio: 1.0
+  budget_policy: same_optimizer_steps
+  night_domain: night
+  evaluation_confidence: 0.001
+  prediction_confidence: 0.25
+  match_iou: 0.5
+  bootstrap_iterations: 1000
+  confidence_level: 0.95
+  tensorboard: true
+  save_resolved_config: true
+  log_level: INFO

@@ -1,0 +1,18 @@
+# Core configuration and CLI
+PyYAML>=6.0
+
+# Install a CUDA-matching PyTorch build for the target machine as needed.
+torch>=2.1
+torchvision>=0.16
+
+# Image, data, training, API, and test dependencies
+opencv-python>=4.8
+Pillow>=10.0
+numpy>=1.26
+pandas>=2.1
+tensorboard>=2.14
+fastapi>=0.104
+uvicorn[standard]>=0.24
+python-multipart>=0.0.9
+ultralytics>=8.3
+pytest>=7.4

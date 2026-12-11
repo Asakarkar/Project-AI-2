@@ -1,0 +1,38 @@
+generation:
+  output_format: jpg
+  resume: true
+  simulation:
+    intensity_limits:
+      low_illumination: 0.8
+      gamma_adjustment: 0.85
+      sensor_noise: 0.8
+      spatial_illumination: 0.85
+      vignette: 0.75
+    safeguards:
+      min_mean_luma: 18.0
+      min_std_luma: 6.0
+    presets:
+      baseline:
+        low_illumination: 0.35
+      gamma_only:
+        gamma_adjustment: 0.5
+      noise_only:
+        sensor_noise: 0.4
+      spatial_only:
+        spatial_illumination: 0.55
+      combined:
+        low_illumination: 0.25
+        gamma_adjustment: 0.3
+        sensor_noise: 0.25
+        spatial_illumination: 0.35
+        vignette: 0.2
+  validation:
+    species_confidence_threshold: 0.7
+    blur_variance_min: null
+    min_brightness_mean: 18.0
+    phash_distance: 4
+    feature_batch_size: 16
+    max_metric_images: 5000
+    kid_subsets: 10
+    kid_subset_size: 1000
+    preview_limit: 12

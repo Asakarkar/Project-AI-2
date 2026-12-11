@@ -1,0 +1,33 @@
+{
+  "environment": {
+    "python": "3.14.6",
+    "torch": "2.14.1+cpu",
+    "cuda_available": false,
+    "device": "cpu"
+  },
+  "reproducibility": {
+    "seed": 42,
+    "deterministic": true
+  },
+  "model": {
+    "implementation": "ultralytics",
+    "architecture": "yolo11n.yaml",
+    "pretrained": false,
+    "image_size": 640,
+    "batch_size": 8,
+    "epochs": 20,
+    "workers": 2,
+    "amp": false
+  },
+  "sha256_fingerprints": {
+    "real_manifest_csv": "d16d7ca8519c2b56878cdb99614d84030c94fb16810c74226035d8e40a61c715",
+    "visual_quality_audit_csv": "949ca7fc4025417654ac8876aa2e3dadd0526f2850da699098cf9414548f44a7",
+    "experiment_config_yaml": "c467c1ca358f7d76351ecf4941c731ea56507863d99180e2aba0f52580d8f66e",
+    "data_exp_a_yaml": "72e9c565815b04b64a503590060b775b35d336a51c4a0cef64d72887e0123960",
+    "data_exp_b_yaml": "31af082dc27b84b40478de67e6683aac61e12a714876570c89af85baec4532d4",
+    "train_real_only_txt": "394220bb4040c0765fa9e87e59708f381d7f08fde9d9660fa52f2b2ee839595f",
+    "train_real_plus_synthetic_txt": "d0d28b77602a3d6de62679ab6ad555a2f3860ec5931316f4f5afeae91d166ebb",
+    "val_real_txt": "bfb24be9b65feef662b394777fad9edf3c5b3ffebe5b43aeb03b7c73a70dce31",
+    "test_real_txt": "a069c1587712458ab9ddd85575bb9c728e5f0016b562b919c146b4a502334498"
+  }
+}
