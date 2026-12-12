@@ -1,0 +1,389 @@
+{
+  "source_audit_csv": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\reports\\ena24_lowlight_combined_balanced_v1\\visual_quality_audit.csv",
+  "included_count": 20,
+  "excluded_count": 6,
+  "included_pass_images": [
+    {
+      "source_filename": "1044.jpg",
+      "generated_image_id": "5acfa1f72273ee1b344fd208",
+      "source_image_id": "6152930b9ce64654f61c6f65",
+      "source_dataset_split": "train",
+      "source_sha256": "b2c2d7f5c29ab782ea78e487797037a28a9edd29dc4a63a52135c4a8eae36990",
+      "generated_sha256": "c21b5e2887272c5e1b69a8811cc7fd7429de3a9d7f2ad6fd96e28a1e1387a87b",
+      "species": [
+        "Eastern Chipmunk"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\5acfa1f72273ee1b344fd208__1044.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\5acfa1f72273ee1b344fd208__1044.txt"
+    },
+    {
+      "source_filename": "1252.jpg",
+      "generated_image_id": "100b3bc8ffd4c29845839c21",
+      "source_image_id": "fc49698b00993b74e8d40431",
+      "source_dataset_split": "train",
+      "source_sha256": "65fba4fe43eb7f64d19340deb1a07bfdb441cee8a2879e3260a7331560b813ad",
+      "generated_sha256": "e48dae1ae9edf7a5200da3b4193c39ee241c99efb0a2f945e86ec46b1455088b",
+      "species": [
+        "Woodchuck"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\100b3bc8ffd4c29845839c21__1252.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\100b3bc8ffd4c29845839c21__1252.txt"
+    },
+    {
+      "source_filename": "1608.jpg",
+      "generated_image_id": "cccec9de267d27e2e695e07e",
+      "source_image_id": "9b7516549543819f3aa8c610",
+      "source_dataset_split": "train",
+      "source_sha256": "47b5a9220639388182579c6ef68a685eea75d2d499437a58d252f4fb0145db2a",
+      "generated_sha256": "2c006602a006c7c5443b092d2a52389ea8a8b546dba7f6e3a7ff0e046551269d",
+      "species": [
+        "Bird"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\cccec9de267d27e2e695e07e__1608.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\cccec9de267d27e2e695e07e__1608.txt"
+    },
+    {
+      "source_filename": "204.jpg",
+      "generated_image_id": "3910cceb4ef69337532b9d49",
+      "source_image_id": "696abe82feaefc60bc103136",
+      "source_dataset_split": "train",
+      "source_sha256": "2e38836c7943684c46b3309659c05c283a2a7f5ed9997559bb99edf3c9486ae3",
+      "generated_sha256": "06964f92b88e0ed425e3755fd749d353e67c085f53d3f57ce51783c6959e7766",
+      "species": [
+        "Eastern Gray Squirrel"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\3910cceb4ef69337532b9d49__204.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\3910cceb4ef69337532b9d49__204.txt"
+    },
+    {
+      "source_filename": "5200.jpg",
+      "generated_image_id": "1154076eca7ddb2eb8ce093f",
+      "source_image_id": "39a773bf2fb58e14722968a2",
+      "source_dataset_split": "train",
+      "source_sha256": "1aef8e3f4c1b3d9b7b97c99123d96ba5ecbcd01b15058e7af60fe9665cd7b03e",
+      "generated_sha256": "d990d69cb340bac371e6f5d062ef4dca48e235b594710ca6bddfbab2acbdf07c",
+      "species": [
+        "Dog"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\1154076eca7ddb2eb8ce093f__5200.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\1154076eca7ddb2eb8ce093f__5200.txt"
+    },
+    {
+      "source_filename": "5248.jpg",
+      "generated_image_id": "3c4185fa8ffeea2c6f8368d1",
+      "source_image_id": "74480c13ed4546f9d0b3a4da",
+      "source_dataset_split": "train",
+      "source_sha256": "5ba676b2ea51218ab198f30b4110a81b6524462e06f0e9bad453d94241f9da3a",
+      "generated_sha256": "f90dc8844edceeb1bfc30d2ad6d252873905b68a058b1e47fd5a6f5cbaffe9dd",
+      "species": [
+        "Dog"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\3c4185fa8ffeea2c6f8368d1__5248.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\3c4185fa8ffeea2c6f8368d1__5248.txt"
+    },
+    {
+      "source_filename": "5299.jpg",
+      "generated_image_id": "53c0f36d7c97a0bca9462b99",
+      "source_image_id": "be561702b435c23131db1f18",
+      "source_dataset_split": "train",
+      "source_sha256": "578338822c4c513960518ed4824b4ad5f6969c837798a584edb3b1d85e6e4786",
+      "generated_sha256": "28accdd82c8e2b0ad3036a516088a8c89fe0d3184b2ef0f6ecbc998ea11ecd32",
+      "species": [
+        "Dog"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\53c0f36d7c97a0bca9462b99__5299.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\53c0f36d7c97a0bca9462b99__5299.txt"
+    },
+    {
+      "source_filename": "5442.jpg",
+      "generated_image_id": "6a1623aaa28db2eb6b5b3b89",
+      "source_image_id": "056a46e571965519df4b7a22",
+      "source_dataset_split": "train",
+      "source_sha256": "e140611dc2889db3a8b732a5ae909abc2d9666049fb48938a0cb1ae8cbfa4ad9",
+      "generated_sha256": "91cc743a744904737165346e19c84b60a3398f2f5511142b8cad1387eb856d0f",
+      "species": [
+        "Dog"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\6a1623aaa28db2eb6b5b3b89__5442.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\6a1623aaa28db2eb6b5b3b89__5442.txt"
+    },
+    {
+      "source_filename": "5459.jpg",
+      "generated_image_id": "3c47c11b2313784c003844c3",
+      "source_image_id": "066c017cbbb78e68d4630478",
+      "source_dataset_split": "train",
+      "source_sha256": "6413d5d41d90a75676aca5cf5880c22f5f5dc2e451b884e264ecc95dd93805d3",
+      "generated_sha256": "908553134cf76c79324b7871625da9005ae43eb957dc047180d4c6f43e012d92",
+      "species": [
+        "Dog"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\3c47c11b2313784c003844c3__5459.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\3c47c11b2313784c003844c3__5459.txt"
+    },
+    {
+      "source_filename": "5981.jpg",
+      "generated_image_id": "799db7c2a4743c01c0462cc5",
+      "source_image_id": "ef67a939b8abdc7a0a6ee11e",
+      "source_dataset_split": "train",
+      "source_sha256": "7ac609df56389fe5da04706ce419aec3d2825ea19bea222e2812bedca5acd2bb",
+      "generated_sha256": "2b5f0886f9438f9698c013071982434ca6a9cf020b384a711ef303d8294c7104",
+      "species": [
+        "Wild Turkey"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\799db7c2a4743c01c0462cc5__5981.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\799db7c2a4743c01c0462cc5__5981.txt"
+    },
+    {
+      "source_filename": "5994.jpg",
+      "generated_image_id": "a293dc7a4470f667f0c59e45",
+      "source_image_id": "b09c8a237cd7a77ede3d932e",
+      "source_dataset_split": "train",
+      "source_sha256": "7ec63b4b398918fa73e906f148717717788d55ae3aefe3f1b712a2d42b9d0bcd",
+      "generated_sha256": "285252eef49fc6da324bf030898a8410497c181c39bbaf8ffb130288377cf7b9",
+      "species": [
+        "Wild Turkey"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\a293dc7a4470f667f0c59e45__5994.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\a293dc7a4470f667f0c59e45__5994.txt"
+    },
+    {
+      "source_filename": "6012.jpg",
+      "generated_image_id": "f4842cf0596883208b58194b",
+      "source_image_id": "bbab624b7f9f12b325f5b1e2",
+      "source_dataset_split": "train",
+      "source_sha256": "a55560b5d77d8b7acb208eefc54418604a1a2244d35e9b3e7230cda9ee0a293d",
+      "generated_sha256": "9e564408cf3a11292798d9753772a3de7f7a87abdbb568a9895479bb27510e8b",
+      "species": [
+        "Wild Turkey"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\f4842cf0596883208b58194b__6012.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\f4842cf0596883208b58194b__6012.txt"
+    },
+    {
+      "source_filename": "620.jpg",
+      "generated_image_id": "057e2796a65c8e92ea145b45",
+      "source_image_id": "4860a4a017c73e94df1c6260",
+      "source_dataset_split": "train",
+      "source_sha256": "35d29eb6a642e269bd64daa046cbcb73e2b3e58f44acebd073fda5533d1f74cf",
+      "generated_sha256": "14ffe9df8e6de70cd57ffa815bf98aaa2a4f14dc92620866382760f7649255d2",
+      "species": [
+        "Eastern Fox Squirrel"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\057e2796a65c8e92ea145b45__620.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\057e2796a65c8e92ea145b45__620.txt"
+    },
+    {
+      "source_filename": "6514.jpg",
+      "generated_image_id": "063268fa4726e80975e82e71",
+      "source_image_id": "59c05f5b474a2f494de3080c",
+      "source_dataset_split": "train",
+      "source_sha256": "c103c59e05af5afd2af33315bb5fe4e537d2dec88088f9359ec6be0aa3a3125c",
+      "generated_sha256": "a2ecbd1ce9a4b1a1782c90965b32cc70048718957767476b32aadc6b584ad9c8",
+      "species": [
+        "Chicken"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\063268fa4726e80975e82e71__6514.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\063268fa4726e80975e82e71__6514.txt"
+    },
+    {
+      "source_filename": "7027.jpg",
+      "generated_image_id": "b5601c36ba229596c30e1cee",
+      "source_image_id": "e6bb0e64b972b4753457bd4e",
+      "source_dataset_split": "train",
+      "source_sha256": "f0383adde3c3edd3a8d388f1058232e17efbf3f9d4d73890b52442267c6aa55b",
+      "generated_sha256": "4d43dd5af179c7d568495adf3a2a754eda60d89716d99f6180f42b478bec4659",
+      "species": [
+        "Domestic Cat"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\b5601c36ba229596c30e1cee__7027.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\b5601c36ba229596c30e1cee__7027.txt"
+    },
+    {
+      "source_filename": "7876.jpg",
+      "generated_image_id": "7a3091a5ff961753a6323cd2",
+      "source_image_id": "093c67e7cad2a7864bc19304",
+      "source_dataset_split": "train",
+      "source_sha256": "f901e8a2bb0b87a5821d8201a990dc4d7f8553d5dd8c010365a3705ae43c8d53",
+      "generated_sha256": "52f3b35ab911e27ab89be256efaa62698ebaf56080d244514289ee590e96c78f",
+      "species": [
+        "American Crow"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\7a3091a5ff961753a6323cd2__7876.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\7a3091a5ff961753a6323cd2__7876.txt"
+    },
+    {
+      "source_filename": "7911.jpg",
+      "generated_image_id": "a16a40bf8d75dbee08fbe3b2",
+      "source_image_id": "1344d7413bbe1641e48650a4",
+      "source_dataset_split": "train",
+      "source_sha256": "e98dca80703a9abfa4de164a40f3f7fba52478146af2b1c15dd6ad7c30275430",
+      "generated_sha256": "2248b547eea3b954a70997e3a81fcb85f83f18641226cf7bb0575c40b885f4b0",
+      "species": [
+        "American Crow"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\a16a40bf8d75dbee08fbe3b2__7911.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\a16a40bf8d75dbee08fbe3b2__7911.txt"
+    },
+    {
+      "source_filename": "8154.jpg",
+      "generated_image_id": "381ba481275a05b0a5449817",
+      "source_image_id": "779a76d8d278ae79d00d6132",
+      "source_dataset_split": "train",
+      "source_sha256": "bc9e511d93d19f3fe869d318ad9f23e34ec2c88db0f03f2dc99d6c98430f7209",
+      "generated_sha256": "23dc00b6af471573e0f90efc397a8fa45719ab9a5787890d936efe4f18f17180",
+      "species": [
+        "American Crow"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\381ba481275a05b0a5449817__8154.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\381ba481275a05b0a5449817__8154.txt"
+    },
+    {
+      "source_filename": "8493.jpg",
+      "generated_image_id": "3ee8b5e715fb34ed536ce054",
+      "source_image_id": "e99271455a8d9735613dce07",
+      "source_dataset_split": "train",
+      "source_sha256": "794df29072f1b7bd771011a9a50bc6c59c1eb379bcc639bf57ce35c8688dfe55",
+      "generated_sha256": "185927c9c5e6ccda3d238ab3afe2003ad1fe2a00eec3633b0e8aa75ed8d25a3b",
+      "species": [
+        "American Crow",
+        "Eastern Cottontail"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\3ee8b5e715fb34ed536ce054__8493.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\3ee8b5e715fb34ed536ce054__8493.txt"
+    },
+    {
+      "source_filename": "8546.jpg",
+      "generated_image_id": "37b26205abd4a7ddde27e811",
+      "source_image_id": "34ae46149b968b487863ba3a",
+      "source_dataset_split": "train",
+      "source_sha256": "b9757763a8122fd40156742991b5e420276e730eaaf7c7609692457d4a53acfa",
+      "generated_sha256": "2c70d3559416382b5f278869ebdded0f2310be3cb709d274da220b1f8b50e593",
+      "species": [
+        "American Crow"
+      ],
+      "audit_status": "PASS",
+      "audit_reason": "Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment.",
+      "experiment_image_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\images\\37b26205abd4a7ddde27e811__8546.jpg",
+      "experiment_label_path": "d:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\experiments\\ena24_lowlight_v1\\synthetic_train\\labels\\37b26205abd4a7ddde27e811__8546.txt"
+    }
+  ],
+  "excluded_needs_review_images": [
+    {
+      "source_filename": "1472.jpg",
+      "generated_image_id": "fbf6499d0b39bd008cfe4a31",
+      "source_image_id": "b9c8083554986fd1f616cb7c",
+      "source_dataset_split": "train",
+      "source_sha256": "aacd71e6ad8956cb41bd2343bb6d4e07d6b099475e77ccb2e02dc3e8a832ce7b",
+      "generated_sha256": "832cf5ed5f7b395978b5cf268fdad73dda01c5b9f390248df43dffddcb1a0dde",
+      "species": [
+        "Wild Turkey"
+      ],
+      "audit_status": "NEEDS_REVIEW",
+      "audit_reason": "Small, partially occluded Wild Turkey at far-right edge in forest shadow (luma 37.2)."
+    },
+    {
+      "source_filename": "5624.jpg",
+      "generated_image_id": "fabaf773a05b3991ad3b4b68",
+      "source_image_id": "0c38afb29d5586374c135a59",
+      "source_dataset_split": "train",
+      "source_sha256": "1aa57ea191fbebabf1fc6949a8b3bf9b99fef32392b66bf44d0dd0c1922d9ec3",
+      "generated_sha256": "4f5075957f31aace3a0d96c2df7dca2e6631c0be2f2e762f90d8f028eb24b05a",
+      "species": [
+        "Dog"
+      ],
+      "audit_status": "NEEDS_REVIEW",
+      "audit_reason": "Black-coated Dog in shaded garden; reduced internal coat detail after darkening (luma 41.85)."
+    },
+    {
+      "source_filename": "6188.jpg",
+      "generated_image_id": "4428b6dd22a9af1e46457653",
+      "source_image_id": "e29d09cf98921fe949b40834",
+      "source_dataset_split": "train",
+      "source_sha256": "27bc6dc97da30e8a4427d8bba8867fc6329e7f961685c9a717fd50fa23e28652",
+      "generated_sha256": "4c340b8fdc8300832451f8bfba5c8dd2b46fc0b4c4a36ff64da69554985ad017",
+      "species": [
+        "Chicken"
+      ],
+      "audit_status": "NEEDS_REVIEW",
+      "audit_reason": "Partial Chicken in shadowed bottom-left corner next to dark compost bin (luma 42.46)."
+    },
+    {
+      "source_filename": "6192.jpg",
+      "generated_image_id": "751e2c8eb49761d74a98bff6",
+      "source_image_id": "b93c8085ca99f978e544a579",
+      "source_dataset_split": "train",
+      "source_sha256": "c3de40ff8226daae145131b7b041c5f1a2a6c56610b5e4d2ea20c22670527c78",
+      "generated_sha256": "b65b1a837ff12735afb8815eac0d87d33ecf8d37db946b05c4a23fd75346cea1",
+      "species": [
+        "Chicken"
+      ],
+      "audit_status": "NEEDS_REVIEW",
+      "audit_reason": "Partial Chicken in shadowed bottom-left corner next to dark compost bin (luma 39.41)."
+    },
+    {
+      "source_filename": "7469.jpg",
+      "generated_image_id": "96fd243e45d446f4982a209c",
+      "source_image_id": "d4757b21ff211a9fadbf08f7",
+      "source_dataset_split": "train",
+      "source_sha256": "e501a9e3628a04002ce51cd2cf45e2ee9e95ac3520eef7de6b6dda792dffe1f7",
+      "generated_sha256": "8cfe1cdeaa610281e1c5f88d9c8598668780db21e881cf396e900d2186481ec8",
+      "species": [
+        "Bobcat"
+      ],
+      "audit_status": "NEEDS_REVIEW",
+      "audit_reason": "Small, camouflaged Bobcat among trees/leaves with moderate contrast loss (luma 47.45)."
+    },
+    {
+      "source_filename": "8407.jpg",
+      "generated_image_id": "81cecc45b0ae6fe3485cb7b8",
+      "source_image_id": "b6b80839bc0971a82b5e5181",
+      "source_dataset_split": "train",
+      "source_sha256": "3f27d2dedd3e3a7215c952eebe48e1e32289735abd39f97798d00057df014391",
+      "generated_sha256": "a03e962466237b2c86743b843f1a52780b6e7f0d6e807525ffedfbe746672a94",
+      "species": [
+        "American Crow",
+        "Eastern Cottontail"
+      ],
+      "audit_status": "NEEDS_REVIEW",
+      "audit_reason": "Tiny edge-cropped Eastern Cottontail at far right and dark American Crow at left (luma 39.97)."
+    }
+  ]
+}

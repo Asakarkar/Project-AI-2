@@ -1,0 +1,58 @@
+project:
+  name: Project_AI_2
+  seed: 42
+
+runtime:
+  profile: local
+  device: auto
+  workers: 0
+  distributed:
+    enabled: false
+    backend: nccl
+    world_size: 1
+
+data:
+  root: "${WILDLIFE_DATA_ROOT:datasets}"
+  zip_path: "${WILDLIFE_ZIP_PATH:datasets/raw/my_wildlife_dataset.zip}"
+  sample_mode: true
+  image_size: 128
+  batch_size: 2
+  pin_memory: false
+  split:
+    train: 0.8
+    validation: 0.1
+    test: 0.1
+    group_fields:
+      - capture_sequence
+      - group_id
+      - location_id
+      - camera_id
+      - checksum
+
+preprocessing:
+  resize_mode: letterbox
+  normalization: minus_one_one
+  cache_enabled: false
+  cache_dir: "${WILDLIFE_IMAGE_CACHE_DIR:datasets/processed/.cache}"
+  output_format: png
+  quality:
+    min_width: 16
+    min_height: 16
+    min_file_size: 1
+
+paths:
+  checkpoints: "${WILDLIFE_CHECKPOINT_DIR:checkpoints}"
+  logs: "${WILDLIFE_LOG_DIR:logs}"
+  reports: "${WILDLIFE_REPORTS_DIR:reports}"
+  manifests: "${WILDLIFE_MANIFEST_PATH:data/manifests/sample_manifest.csv}"
+  extracted: "${WILDLIFE_EXTRACTION_DIR:datasets/extracted}"
+  fixtures: datasets/fixtures
+  processed: "${WILDLIFE_PROCESSED_DIR:datasets/processed}"
+  synthetic: "${WILDLIFE_SYNTHETIC_DIR:datasets/synthetic}"
+  yolo: "${WILDLIFE_YOLO_PROJECT_DIR:models/yolo}"
+
+training:
+  epochs: 2
+  amp: false
+  precision: fp32
+  resume: true

@@ -1,0 +1,27 @@
+source_filename,generated_image_id,species,dimensions,box_count,source_brightness,generated_brightness,generated_contrast,generated_blur,ssim,safeguard_flagged,audit_status,audit_reason
+1044.jpg,5acfa1f72273ee1b344fd208,Eastern Chipmunk,2048x1536,1,96.95,44.26,46.93,411.62,0.5533,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+1252.jpg,100b3bc8ffd4c29845839c21,Woodchuck,2048x1536,1,121.67,60.08,45.89,385.89,0.6218,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+1472.jpg,fbf6499d0b39bd008cfe4a31,Wild Turkey,2048x1536,1,85.67,37.2,41.97,1042.08,0.5108,False,NEEDS_REVIEW,"Small, partially occluded Wild Turkey at far-right edge in forest shadow (luma 37.2)."
+1608.jpg,cccec9de267d27e2e695e07e,Bird,2048x1536,2,127.81,61.85,45.87,561.82,0.6473,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+204.jpg,3910cceb4ef69337532b9d49,Eastern Gray Squirrel,1920x1080,1,97.73,43.03,39.29,780.62,0.5864,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+5200.jpg,1154076eca7ddb2eb8ce093f,Dog,2048x1536,1,87.72,39.11,37.92,336.23,0.5371,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+5248.jpg,3c4185fa8ffeea2c6f8368d1,Dog,1920x1080,2,107.09,48.58,35.53,588.88,0.6056,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+5299.jpg,53c0f36d7c97a0bca9462b99,Dog,1920x1080,1,92.75,41.31,42.25,403.49,0.5472,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+5442.jpg,6a1623aaa28db2eb6b5b3b89,Dog,1920x1080,1,84.41,38.78,45.64,857.67,0.5275,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+5459.jpg,3c47c11b2313784c003844c3,Dog,2048x1536,1,95.64,43.25,41.29,736.32,0.5511,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+5624.jpg,fabaf773a05b3991ad3b4b68,Dog,1920x1080,1,93.3,41.85,38.14,861.33,0.5582,False,NEEDS_REVIEW,Black-coated Dog in shaded garden; reduced internal coat detail after darkening (luma 41.85).
+5981.jpg,799db7c2a4743c01c0462cc5,Wild Turkey,1920x1080,2,90.1,39.82,41.67,411.82,0.552,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+5994.jpg,a293dc7a4470f667f0c59e45,Wild Turkey,1920x1080,1,101.55,46.8,43.11,481.31,0.5835,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+6012.jpg,f4842cf0596883208b58194b,Wild Turkey,1920x1080,1,94.98,41.57,35.37,440.29,0.5696,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+6188.jpg,4428b6dd22a9af1e46457653,Chicken,1920x1080,1,93.4,42.46,44.12,721.75,0.5541,False,NEEDS_REVIEW,Partial Chicken in shadowed bottom-left corner next to dark compost bin (luma 42.46).
+6192.jpg,751e2c8eb49761d74a98bff6,Chicken,1920x1080,1,88.43,39.41,42.28,685.64,0.5386,False,NEEDS_REVIEW,Partial Chicken in shadowed bottom-left corner next to dark compost bin (luma 39.41).
+620.jpg,057e2796a65c8e92ea145b45,Eastern Fox Squirrel,2048x1536,1,106.49,48.57,39.84,492.81,0.5728,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+6514.jpg,063268fa4726e80975e82e71,Chicken,2048x1536,1,93.93,45.75,53.49,280.54,0.5472,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+7027.jpg,b5601c36ba229596c30e1cee,Domestic Cat,1920x1080,1,103.1,45.46,37.65,363.86,0.5964,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+7469.jpg,96fd243e45d446f4982a209c,Bobcat,1920x1080,1,106.11,47.45,38.87,491.24,0.6171,False,NEEDS_REVIEW,"Small, camouflaged Bobcat among trees/leaves with moderate contrast loss (luma 47.45)."
+7876.jpg,7a3091a5ff961753a6323cd2,American Crow,2048x1536,2,200.25,114.74,35.61,612.8,0.8017,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+7911.jpg,a16a40bf8d75dbee08fbe3b2,American Crow,2048x1536,1,115.62,53.62,40.35,490.85,0.5998,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+8154.jpg,381ba481275a05b0a5449817,American Crow,1920x1080,1,96.84,41.07,29.69,800.79,0.5831,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+8407.jpg,81cecc45b0ae6fe3485cb7b8,"American Crow, Eastern Cottontail",1920x1080,2,95.09,39.97,26.72,716.11,0.5728,False,NEEDS_REVIEW,Tiny edge-cropped Eastern Cottontail at far right and dark American Crow at left (luma 39.97).
+8493.jpg,3ee8b5e715fb34ed536ce054,"American Crow, Eastern Cottontail",1920x1080,3,102.5,45.32,33.11,811.92,0.5934,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."
+8546.jpg,37b26205abd4a7ddde27e811,American Crow,1920x1080,1,100.81,44.08,30.75,820.85,0.5927,False,PASS,"Clear animal visibility, realistic low-light tone, clean texture, and tight bounding-box alignment."

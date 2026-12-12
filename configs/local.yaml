@@ -1,0 +1,36 @@
+runtime:
+  profile: local
+  device: auto
+  workers: 0
+
+data:
+  root: "${WILDLIFE_DATA_ROOT:datasets/sample}"
+  sample_mode: true
+  image_size: 128
+  batch_size: 2
+  pin_memory: false
+
+training:
+  epochs: 2
+  amp: false
+  precision: fp32
+
+cyclegan:
+  model:
+    generator_filters: 32
+    discriminator_filters: 32
+    residual_blocks: 3
+  training:
+    decay_start_epoch: 1
+    checkpoint_every_epochs: 1
+
+yolo:
+  device: auto
+  image_size: 128
+  batch_size: 1
+  epochs: 3
+  workers: 0
+  patience: 2
+  save_period: 1
+  close_mosaic: 0
+  amp: false

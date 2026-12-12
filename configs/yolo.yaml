@@ -1,0 +1,20 @@
+yolo:
+  implementation: ultralytics
+  model: yolo11n.yaml
+  pretrained: false
+  pretrained_weights: null
+  image_size: 640
+  batch_size: 16
+  epochs: 50
+  workers: 4
+  patience: 20
+  save_period: 5
+  close_mosaic: 10
+  amp: true
+  deterministic: true
+  class_map: null
+  evaluation_split: test
+  conf: 0.001
+  iou: 0.6
+  max_det: 300
+  run_name: baseline

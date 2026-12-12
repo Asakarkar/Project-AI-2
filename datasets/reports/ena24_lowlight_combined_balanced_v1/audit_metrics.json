@@ -1,0 +1,1064 @@
+[
+  {
+    "source_filename": "1044.jpg",
+    "generated_image_id": "5acfa1f72273ee1b344fd208",
+    "source_image_id": "6152930b9ce64654f61c6f65",
+    "species": "Eastern Chipmunk",
+    "dimensions": "2048x1536",
+    "box_count": 1,
+    "source_brightness": 96.95,
+    "generated_brightness": 44.26,
+    "generated_contrast": 46.93,
+    "generated_blur": 411.62,
+    "ssim": 0.5533,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\1044.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\5acfa1f72273ee1b344fd208__1044.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          1202.528256,
+          1181.128704,
+          1408.741376,
+          1308.1875456
+        ],
+        "class_name": "Eastern Chipmunk",
+        "source_annotation_id": "da418a78-1df9-11ea-b3f5-5cf370671a19",
+        "source_bbox_xywh": [
+          1202.528256,
+          1181.128704,
+          206.21312,
+          127.05884160000001
+        ],
+        "source_class_id": 2,
+        "yolo_class_id": 2
+      }
+    ]
+  },
+  {
+    "source_filename": "1252.jpg",
+    "generated_image_id": "100b3bc8ffd4c29845839c21",
+    "source_image_id": "fc49698b00993b74e8d40431",
+    "species": "Woodchuck",
+    "dimensions": "2048x1536",
+    "box_count": 1,
+    "source_brightness": 121.67,
+    "generated_brightness": 60.08,
+    "generated_contrast": 45.89,
+    "generated_blur": 385.89,
+    "ssim": 0.6218,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\1252.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\100b3bc8ffd4c29845839c21__1252.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          139.1939584,
+          1160.4986880000001,
+          402.7961344,
+          1296.9434112000001
+        ],
+        "class_name": "Woodchuck",
+        "source_annotation_id": "e10d3218-1df9-11ea-97ba-5cf370671a19",
+        "source_bbox_xywh": [
+          139.1939584,
+          1160.4986880000001,
+          263.602176,
+          136.4447232
+        ],
+        "source_class_id": 3,
+        "yolo_class_id": 3
+      }
+    ]
+  },
+  {
+    "source_filename": "1472.jpg",
+    "generated_image_id": "fbf6499d0b39bd008cfe4a31",
+    "source_image_id": "b9c8083554986fd1f616cb7c",
+    "species": "Wild Turkey",
+    "dimensions": "2048x1536",
+    "box_count": 1,
+    "source_brightness": 85.67,
+    "generated_brightness": 37.2,
+    "generated_contrast": 41.97,
+    "generated_blur": 1042.08,
+    "ssim": 0.5108,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\1472.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\fbf6499d0b39bd008cfe4a31__1472.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          1939.904512,
+          890.168832,
+          2047.9991808,
+          1122.3168
+        ],
+        "class_name": "Wild Turkey",
+        "source_annotation_id": "e98e7b2e-1df9-11ea-b0a1-5cf370671a19",
+        "source_bbox_xywh": [
+          1939.904512,
+          890.168832,
+          108.0946688,
+          232.147968
+        ],
+        "source_class_id": 4,
+        "yolo_class_id": 4
+      }
+    ]
+  },
+  {
+    "source_filename": "1608.jpg",
+    "generated_image_id": "cccec9de267d27e2e695e07e",
+    "source_image_id": "9b7516549543819f3aa8c610",
+    "species": "Bird",
+    "dimensions": "2048x1536",
+    "box_count": 2,
+    "source_brightness": 127.81,
+    "generated_brightness": 61.85,
+    "generated_contrast": 45.87,
+    "generated_blur": 561.82,
+    "ssim": 0.6473,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\1608.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\cccec9de267d27e2e695e07e__1608.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          562.665472,
+          955.209216,
+          652.9579008000001,
+          1043.1472128
+        ],
+        "class_name": "Bird",
+        "source_annotation_id": "ee8c61ca-1df9-11ea-b35b-5cf370671a19",
+        "source_bbox_xywh": [
+          562.665472,
+          955.209216,
+          90.2924288,
+          87.9379968
+        ],
+        "source_class_id": 0,
+        "yolo_class_id": 0
+      },
+      {
+        "bbox_xyxy": [
+          843.776,
+          969.364992,
+          1018.9152256,
+          1062.5415168
+        ],
+        "class_name": "Bird",
+        "source_annotation_id": "ee8c61cb-1df9-11ea-b7a9-5cf370671a19",
+        "source_bbox_xywh": [
+          843.776,
+          969.364992,
+          175.1392256,
+          93.17652480000001
+        ],
+        "source_class_id": 0,
+        "yolo_class_id": 0
+      }
+    ]
+  },
+  {
+    "source_filename": "204.jpg",
+    "generated_image_id": "3910cceb4ef69337532b9d49",
+    "source_image_id": "696abe82feaefc60bc103136",
+    "species": "Eastern Gray Squirrel",
+    "dimensions": "1920x1080",
+    "box_count": 1,
+    "source_brightness": 97.73,
+    "generated_brightness": 43.03,
+    "generated_contrast": 39.29,
+    "generated_blur": 780.62,
+    "ssim": 0.5864,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\204.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\3910cceb4ef69337532b9d49__204.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          452.06016,
+          927.30852,
+          735.4252799999999,
+          1041.1318800000001
+        ],
+        "class_name": "Eastern Gray Squirrel",
+        "source_annotation_id": "fed7cd66-1df9-11ea-a367-5cf370671a19",
+        "source_bbox_xywh": [
+          452.06016,
+          927.30852,
+          283.36512,
+          113.82336
+        ],
+        "source_class_id": 1,
+        "yolo_class_id": 1
+      }
+    ]
+  },
+  {
+    "source_filename": "5200.jpg",
+    "generated_image_id": "1154076eca7ddb2eb8ce093f",
+    "source_image_id": "39a773bf2fb58e14722968a2",
+    "species": "Dog",
+    "dimensions": "2048x1536",
+    "box_count": 1,
+    "source_brightness": 87.72,
+    "generated_brightness": 39.11,
+    "generated_contrast": 37.92,
+    "generated_blur": 336.23,
+    "ssim": 0.5371,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5200.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\1154076eca7ddb2eb8ce093f__5200.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          1195.25376,
+          193.18272,
+          1697.25952,
+          1506.4473600000001
+        ],
+        "class_name": "Dog",
+        "source_annotation_id": "73ea13a8-1dfa-11ea-9a65-5cf370671a19",
+        "source_bbox_xywh": [
+          1195.25376,
+          193.18272,
+          502.00576,
+          1313.26464
+        ],
+        "source_class_id": 16,
+        "yolo_class_id": 16
+      }
+    ]
+  },
+  {
+    "source_filename": "5248.jpg",
+    "generated_image_id": "3c4185fa8ffeea2c6f8368d1",
+    "source_image_id": "74480c13ed4546f9d0b3a4da",
+    "species": "Dog",
+    "dimensions": "1920x1080",
+    "box_count": 2,
+    "source_brightness": 107.09,
+    "generated_brightness": 48.58,
+    "generated_contrast": 35.53,
+    "generated_blur": 588.88,
+    "ssim": 0.6056,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5248.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\3c4185fa8ffeea2c6f8368d1__5248.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          280.53119999999996,
+          91.4706,
+          794.3616,
+          679.6602
+        ],
+        "class_name": "Dog",
+        "source_annotation_id": "756140f4-1dfa-11ea-867d-5cf370671a19",
+        "source_bbox_xywh": [
+          280.53119999999996,
+          91.4706,
+          513.8304,
+          588.1896
+        ],
+        "source_class_id": 16,
+        "yolo_class_id": 16
+      },
+      {
+        "bbox_xyxy": [
+          1485.0624,
+          654.48,
+          1920.0,
+          1048.8528000000001
+        ],
+        "class_name": "Dog",
+        "source_annotation_id": "756140f5-1dfa-11ea-902d-5cf370671a19",
+        "source_bbox_xywh": [
+          1485.0624,
+          654.48,
+          434.93760000000003,
+          394.3728
+        ],
+        "source_class_id": 16,
+        "yolo_class_id": 16
+      }
+    ]
+  },
+  {
+    "source_filename": "5299.jpg",
+    "generated_image_id": "53c0f36d7c97a0bca9462b99",
+    "source_image_id": "be561702b435c23131db1f18",
+    "species": "Dog",
+    "dimensions": "1920x1080",
+    "box_count": 1,
+    "source_brightness": 92.75,
+    "generated_brightness": 41.31,
+    "generated_contrast": 42.25,
+    "generated_blur": 403.49,
+    "ssim": 0.5472,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5299.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\53c0f36d7c97a0bca9462b99__5299.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          511.5456,
+          245.5488,
+          1016.832,
+          626.1948
+        ],
+        "class_name": "Dog",
+        "source_annotation_id": "76ee149c-1dfa-11ea-a427-5cf370671a19",
+        "source_bbox_xywh": [
+          511.5456,
+          245.5488,
+          505.2864,
+          380.64599999999996
+        ],
+        "source_class_id": 16,
+        "yolo_class_id": 16
+      }
+    ]
+  },
+  {
+    "source_filename": "5442.jpg",
+    "generated_image_id": "6a1623aaa28db2eb6b5b3b89",
+    "source_image_id": "056a46e571965519df4b7a22",
+    "species": "Dog",
+    "dimensions": "1920x1080",
+    "box_count": 1,
+    "source_brightness": 84.41,
+    "generated_brightness": 38.78,
+    "generated_contrast": 45.64,
+    "generated_blur": 857.67,
+    "ssim": 0.5275,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5442.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\6a1623aaa28db2eb6b5b3b89__5442.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          1035.6864,
+          278.9964,
+          1794.4512,
+          1046.9952
+        ],
+        "class_name": "Dog",
+        "source_annotation_id": "7bf3e330-1dfa-11ea-8f89-5cf370671a19",
+        "source_bbox_xywh": [
+          1035.6864,
+          278.9964,
+          758.7647999999999,
+          767.9988000000001
+        ],
+        "source_class_id": 16,
+        "yolo_class_id": 16
+      }
+    ]
+  },
+  {
+    "source_filename": "5459.jpg",
+    "generated_image_id": "3c47c11b2313784c003844c3",
+    "source_image_id": "066c017cbbb78e68d4630478",
+    "species": "Dog",
+    "dimensions": "2048x1536",
+    "box_count": 1,
+    "source_brightness": 95.64,
+    "generated_brightness": 43.25,
+    "generated_contrast": 41.29,
+    "generated_blur": 736.32,
+    "ssim": 0.5511,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5459.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\3c47c11b2313784c003844c3__5459.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          0.0,
+          691.4457600000001,
+          177.229824,
+          1069.5321600000002
+        ],
+        "class_name": "Dog",
+        "source_annotation_id": "7c882a42-1dfa-11ea-98d2-5cf370671a19",
+        "source_bbox_xywh": [
+          0.0,
+          691.4457600000001,
+          177.229824,
+          378.0864
+        ],
+        "source_class_id": 16,
+        "yolo_class_id": 16
+      }
+    ]
+  },
+  {
+    "source_filename": "5624.jpg",
+    "generated_image_id": "fabaf773a05b3991ad3b4b68",
+    "source_image_id": "0c38afb29d5586374c135a59",
+    "species": "Dog",
+    "dimensions": "1920x1080",
+    "box_count": 1,
+    "source_brightness": 93.3,
+    "generated_brightness": 41.85,
+    "generated_contrast": 38.14,
+    "generated_blur": 861.33,
+    "ssim": 0.5582,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5624.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\fabaf773a05b3991ad3b4b68__5624.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          1267.3536,
+          395.5068,
+          1636.5503999999999,
+          719.6795999999999
+        ],
+        "class_name": "Dog",
+        "source_annotation_id": "81aa963e-1dfa-11ea-966b-5cf370671a19",
+        "source_bbox_xywh": [
+          1267.3536,
+          395.5068,
+          369.1968,
+          324.1728
+        ],
+        "source_class_id": 16,
+        "yolo_class_id": 16
+      }
+    ]
+  },
+  {
+    "source_filename": "5981.jpg",
+    "generated_image_id": "799db7c2a4743c01c0462cc5",
+    "source_image_id": "ef67a939b8abdc7a0a6ee11e",
+    "species": "Wild Turkey",
+    "dimensions": "1920x1080",
+    "box_count": 2,
+    "source_brightness": 90.1,
+    "generated_brightness": 39.82,
+    "generated_contrast": 41.67,
+    "generated_blur": 411.82,
+    "ssim": 0.552,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5981.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\799db7c2a4743c01c0462cc5__5981.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          1086.07488,
+          599.3006399999999,
+          1919.9807999999998,
+          1043.0964
+        ],
+        "class_name": "Wild Turkey",
+        "source_annotation_id": "8cd29b4c-1dfa-11ea-ae7b-5cf370671a19",
+        "source_bbox_xywh": [
+          1086.07488,
+          599.3006399999999,
+          833.9059199999999,
+          443.79576000000003
+        ],
+        "source_class_id": 4,
+        "yolo_class_id": 4
+      },
+      {
+        "bbox_xyxy": [
+          373.40736,
+          635.78952,
+          1048.96128,
+          1032.98868
+        ],
+        "class_name": "Wild Turkey",
+        "source_annotation_id": "8cd29b4d-1dfa-11ea-80d6-5cf370671a19",
+        "source_bbox_xywh": [
+          373.40736,
+          635.78952,
+          675.5539200000001,
+          397.19916
+        ],
+        "source_class_id": 4,
+        "yolo_class_id": 4
+      }
+    ]
+  },
+  {
+    "source_filename": "5994.jpg",
+    "generated_image_id": "a293dc7a4470f667f0c59e45",
+    "source_image_id": "b09c8a237cd7a77ede3d932e",
+    "species": "Wild Turkey",
+    "dimensions": "1920x1080",
+    "box_count": 1,
+    "source_brightness": 101.55,
+    "generated_brightness": 46.8,
+    "generated_contrast": 43.11,
+    "generated_blur": 481.31,
+    "ssim": 0.5835,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\5994.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\a293dc7a4470f667f0c59e45__5994.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          8.2475904,
+          682.5276,
+          705.5263104,
+          1069.28532
+        ],
+        "class_name": "Wild Turkey",
+        "source_annotation_id": "8d287d10-1dfa-11ea-8ef4-5cf370671a19",
+        "source_bbox_xywh": [
+          8.2475904,
+          682.5276,
+          697.27872,
+          386.75772
+        ],
+        "source_class_id": 4,
+        "yolo_class_id": 4
+      }
+    ]
+  },
+  {
+    "source_filename": "6012.jpg",
+    "generated_image_id": "f4842cf0596883208b58194b",
+    "source_image_id": "bbab624b7f9f12b325f5b1e2",
+    "species": "Wild Turkey",
+    "dimensions": "1920x1080",
+    "box_count": 1,
+    "source_brightness": 94.98,
+    "generated_brightness": 41.57,
+    "generated_contrast": 35.37,
+    "generated_blur": 440.29,
+    "ssim": 0.5696,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\6012.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\f4842cf0596883208b58194b__6012.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          40.113984,
+          485.49780000000004,
+          734.8141439999999,
+          1043.74116
+        ],
+        "class_name": "Wild Turkey",
+        "source_annotation_id": "8dc09d52-1dfa-11ea-9bce-5cf370671a19",
+        "source_bbox_xywh": [
+          40.113984,
+          485.49780000000004,
+          694.70016,
+          558.24336
+        ],
+        "source_class_id": 4,
+        "yolo_class_id": 4
+      }
+    ]
+  },
+  {
+    "source_filename": "6188.jpg",
+    "generated_image_id": "4428b6dd22a9af1e46457653",
+    "source_image_id": "e29d09cf98921fe949b40834",
+    "species": "Chicken",
+    "dimensions": "1920x1080",
+    "box_count": 1,
+    "source_brightness": 93.4,
+    "generated_brightness": 42.46,
+    "generated_contrast": 44.12,
+    "generated_blur": 721.75,
+    "ssim": 0.5541,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\6188.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\4428b6dd22a9af1e46457653__6188.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          0.0,
+          768.2687999999999,
+          342.79296,
+          1056.51216
+        ],
+        "class_name": "Chicken",
+        "source_annotation_id": "93254734-1dfa-11ea-9e57-5cf370671a19",
+        "source_bbox_xywh": [
+          0.0,
+          768.2687999999999,
+          342.79296,
+          288.24336
+        ],
+        "source_class_id": 18,
+        "yolo_class_id": 18
+      }
+    ]
+  },
+  {
+    "source_filename": "6192.jpg",
+    "generated_image_id": "751e2c8eb49761d74a98bff6",
+    "source_image_id": "b93c8085ca99f978e544a579",
+    "species": "Chicken",
+    "dimensions": "1920x1080",
+    "box_count": 1,
+    "source_brightness": 88.43,
+    "generated_brightness": 39.41,
+    "generated_contrast": 42.28,
+    "generated_blur": 685.64,
+    "ssim": 0.5386,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\6192.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\751e2c8eb49761d74a98bff6__6192.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          0.0,
+          877.41468,
+          306.08256,
+          1063.2384
+        ],
+        "class_name": "Chicken",
+        "source_annotation_id": "93446bdc-1dfa-11ea-a993-5cf370671a19",
+        "source_bbox_xywh": [
+          0.0,
+          877.41468,
+          306.08256,
+          185.82371999999998
+        ],
+        "source_class_id": 18,
+        "yolo_class_id": 18
+      }
+    ]
+  },
+  {
+    "source_filename": "620.jpg",
+    "generated_image_id": "057e2796a65c8e92ea145b45",
+    "source_image_id": "4860a4a017c73e94df1c6260",
+    "species": "Eastern Fox Squirrel",
+    "dimensions": "2048x1536",
+    "box_count": 1,
+    "source_brightness": 106.49,
+    "generated_brightness": 48.57,
+    "generated_contrast": 39.84,
+    "generated_blur": 492.81,
+    "ssim": 0.5728,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\620.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\057e2796a65c8e92ea145b45__620.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          1682.249728,
+          986.433024,
+          1902.258176,
+          1397.32224
+        ],
+        "class_name": "Eastern Fox Squirrel",
+        "source_annotation_id": "937d85e8-1dfa-11ea-aab8-5cf370671a19",
+        "source_bbox_xywh": [
+          1682.249728,
+          986.433024,
+          220.008448,
+          410.88921600000003
+        ],
+        "source_class_id": 12,
+        "yolo_class_id": 12
+      }
+    ]
+  },
+  {
+    "source_filename": "6514.jpg",
+    "generated_image_id": "063268fa4726e80975e82e71",
+    "source_image_id": "59c05f5b474a2f494de3080c",
+    "species": "Chicken",
+    "dimensions": "2048x1536",
+    "box_count": 1,
+    "source_brightness": 93.93,
+    "generated_brightness": 45.75,
+    "generated_contrast": 53.49,
+    "generated_blur": 280.54,
+    "ssim": 0.5472,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\6514.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\063268fa4726e80975e82e71__6514.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          3.88984832,
+          1116.274176,
+          470.67000832,
+          1512.912384
+        ],
+        "class_name": "Chicken",
+        "source_annotation_id": "9d437086-1dfa-11ea-ae8c-5cf370671a19",
+        "source_bbox_xywh": [
+          3.88984832,
+          1116.274176,
+          466.78016,
+          396.638208
+        ],
+        "source_class_id": 18,
+        "yolo_class_id": 18
+      }
+    ]
+  },
+  {
+    "source_filename": "7027.jpg",
+    "generated_image_id": "b5601c36ba229596c30e1cee",
+    "source_image_id": "e6bb0e64b972b4753457bd4e",
+    "species": "Domestic Cat",
+    "dimensions": "1920x1080",
+    "box_count": 1,
+    "source_brightness": 103.1,
+    "generated_brightness": 45.46,
+    "generated_contrast": 37.65,
+    "generated_blur": 363.86,
+    "ssim": 0.5964,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\7027.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\b5601c36ba229596c30e1cee__7027.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          1086.7199999999998,
+          536.5764,
+          1411.2767999999999,
+          693.4680000000001
+        ],
+        "class_name": "Domestic Cat",
+        "source_annotation_id": "b1e1b32e-1dfa-11ea-ac02-5cf370671a19",
+        "source_bbox_xywh": [
+          1086.7199999999998,
+          536.5764,
+          324.5568,
+          156.8916
+        ],
+        "source_class_id": 19,
+        "yolo_class_id": 19
+      }
+    ]
+  },
+  {
+    "source_filename": "7469.jpg",
+    "generated_image_id": "96fd243e45d446f4982a209c",
+    "source_image_id": "d4757b21ff211a9fadbf08f7",
+    "species": "Bobcat",
+    "dimensions": "1920x1080",
+    "box_count": 1,
+    "source_brightness": 106.11,
+    "generated_brightness": 47.45,
+    "generated_contrast": 38.87,
+    "generated_blur": 491.24,
+    "ssim": 0.6171,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\7469.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\96fd243e45d446f4982a209c__7469.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          1631.904,
+          649.6848,
+          1799.65248,
+          830.2932
+        ],
+        "class_name": "Bobcat",
+        "source_annotation_id": "c78bdc9a-1dfa-11ea-83b4-5cf370671a19",
+        "source_bbox_xywh": [
+          1631.904,
+          649.6848,
+          167.74848,
+          180.6084
+        ],
+        "source_class_id": 21,
+        "yolo_class_id": 21
+      }
+    ]
+  },
+  {
+    "source_filename": "7876.jpg",
+    "generated_image_id": "7a3091a5ff961753a6323cd2",
+    "source_image_id": "093c67e7cad2a7864bc19304",
+    "species": "American Crow",
+    "dimensions": "2048x1536",
+    "box_count": 2,
+    "source_brightness": 200.25,
+    "generated_brightness": 114.74,
+    "generated_contrast": 35.61,
+    "generated_blur": 612.8,
+    "ssim": 0.8017,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\7876.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\7a3091a5ff961753a6323cd2__7876.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          1069.850624,
+          920.5217279999999,
+          1175.1124992,
+          998.8472832
+        ],
+        "class_name": "American Crow",
+        "source_annotation_id": "dab81274-1dfa-11ea-961b-5cf370671a19",
+        "source_bbox_xywh": [
+          1069.850624,
+          920.5217279999999,
+          105.2618752,
+          78.3255552
+        ],
+        "source_class_id": 17,
+        "yolo_class_id": 17
+      },
+      {
+        "bbox_xyxy": [
+          549.7856,
+          1343.261184,
+          721.8663424,
+          1453.876992
+        ],
+        "class_name": "American Crow",
+        "source_annotation_id": "dab83964-1dfa-11ea-8381-5cf370671a19",
+        "source_bbox_xywh": [
+          549.7856,
+          1343.261184,
+          172.0807424,
+          110.61580799999999
+        ],
+        "source_class_id": 17,
+        "yolo_class_id": 17
+      }
+    ]
+  },
+  {
+    "source_filename": "7911.jpg",
+    "generated_image_id": "a16a40bf8d75dbee08fbe3b2",
+    "source_image_id": "1344d7413bbe1641e48650a4",
+    "species": "American Crow",
+    "dimensions": "2048x1536",
+    "box_count": 1,
+    "source_brightness": 115.62,
+    "generated_brightness": 53.62,
+    "generated_contrast": 40.35,
+    "generated_blur": 490.85,
+    "ssim": 0.5998,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\7911.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\a16a40bf8d75dbee08fbe3b2__7911.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          586.94656,
+          760.060416,
+          690.9851648,
+          909.6316416
+        ],
+        "class_name": "American Crow",
+        "source_annotation_id": "dbb14062-1dfa-11ea-bf14-5cf370671a19",
+        "source_bbox_xywh": [
+          586.94656,
+          760.060416,
+          104.0386048,
+          149.5712256
+        ],
+        "source_class_id": 17,
+        "yolo_class_id": 17
+      }
+    ]
+  },
+  {
+    "source_filename": "8154.jpg",
+    "generated_image_id": "381ba481275a05b0a5449817",
+    "source_image_id": "779a76d8d278ae79d00d6132",
+    "species": "American Crow",
+    "dimensions": "1920x1080",
+    "box_count": 1,
+    "source_brightness": 96.84,
+    "generated_brightness": 41.07,
+    "generated_contrast": 29.69,
+    "generated_blur": 800.79,
+    "ssim": 0.5831,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\8154.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\381ba481275a05b0a5449817__8154.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          690.1152,
+          372.40668,
+          980.5344,
+          653.9702400000001
+        ],
+        "class_name": "American Crow",
+        "source_annotation_id": "e4f535b6-1dfa-11ea-963e-5cf370671a19",
+        "source_bbox_xywh": [
+          690.1152,
+          372.40668,
+          290.4192,
+          281.56356000000005
+        ],
+        "source_class_id": 17,
+        "yolo_class_id": 17
+      }
+    ]
+  },
+  {
+    "source_filename": "8407.jpg",
+    "generated_image_id": "81cecc45b0ae6fe3485cb7b8",
+    "source_image_id": "b6b80839bc0971a82b5e5181",
+    "species": "American Crow, Eastern Cottontail",
+    "dimensions": "1920x1080",
+    "box_count": 2,
+    "source_brightness": 95.09,
+    "generated_brightness": 39.97,
+    "generated_contrast": 26.72,
+    "generated_blur": 716.11,
+    "ssim": 0.5728,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\8407.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\81cecc45b0ae6fe3485cb7b8__8407.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          0.0,
+          640.55556,
+          254.99904000000004,
+          920.23992
+        ],
+        "class_name": "American Crow",
+        "source_annotation_id": "ee6d4802-1dfa-11ea-a208-5cf370671a19",
+        "source_bbox_xywh": [
+          0.0,
+          640.55556,
+          254.99904000000004,
+          279.68436
+        ],
+        "source_class_id": 17,
+        "yolo_class_id": 17
+      },
+      {
+        "bbox_xyxy": [
+          1856.1791999999998,
+          315.8352,
+          1919.9961599999997,
+          472.7268
+        ],
+        "class_name": "Eastern Cottontail",
+        "source_annotation_id": "ee6d4803-1dfa-11ea-b871-5cf370671a19",
+        "source_bbox_xywh": [
+          1856.1791999999998,
+          315.8352,
+          63.816959999999995,
+          156.8916
+        ],
+        "source_class_id": 7,
+        "yolo_class_id": 7
+      }
+    ]
+  },
+  {
+    "source_filename": "8493.jpg",
+    "generated_image_id": "3ee8b5e715fb34ed536ce054",
+    "source_image_id": "e99271455a8d9735613dce07",
+    "species": "American Crow, Eastern Cottontail",
+    "dimensions": "1920x1080",
+    "box_count": 3,
+    "source_brightness": 102.5,
+    "generated_brightness": 45.32,
+    "generated_contrast": 33.11,
+    "generated_blur": 811.92,
+    "ssim": 0.5934,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\8493.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\3ee8b5e715fb34ed536ce054__8493.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          576.24576,
+          423.74232,
+          798.4185600000001,
+          800.2368
+        ],
+        "class_name": "American Crow",
+        "source_annotation_id": "f127227a-1dfa-11ea-9afb-5cf370671a19",
+        "source_bbox_xywh": [
+          576.24576,
+          423.74232,
+          222.1728,
+          376.49448
+        ],
+        "source_class_id": 17,
+        "yolo_class_id": 17
+      },
+      {
+        "bbox_xyxy": [
+          955.4304,
+          859.95,
+          1205.7408,
+          1063.53
+        ],
+        "class_name": "Eastern Cottontail",
+        "source_annotation_id": "f127227b-1dfa-11ea-8233-5cf370671a19",
+        "source_bbox_xywh": [
+          955.4304,
+          859.95,
+          250.31040000000002,
+          203.58
+        ],
+        "source_class_id": 7,
+        "yolo_class_id": 7
+      },
+      {
+        "bbox_xyxy": [
+          157.231488,
+          251.67455999999999,
+          304.540032,
+          518.5889999999999
+        ],
+        "class_name": "American Crow",
+        "source_annotation_id": "f127227c-1dfa-11ea-bc0b-5cf370671a19",
+        "source_bbox_xywh": [
+          157.231488,
+          251.67455999999999,
+          147.308544,
+          266.91444
+        ],
+        "source_class_id": 17,
+        "yolo_class_id": 17
+      }
+    ]
+  },
+  {
+    "source_filename": "8546.jpg",
+    "generated_image_id": "37b26205abd4a7ddde27e811",
+    "source_image_id": "34ae46149b968b487863ba3a",
+    "species": "American Crow",
+    "dimensions": "1920x1080",
+    "box_count": 1,
+    "source_brightness": 100.81,
+    "generated_brightness": 44.08,
+    "generated_contrast": 30.75,
+    "generated_blur": 820.85,
+    "ssim": 0.5927,
+    "safeguard_flagged": false,
+    "src_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\raw\\ena24\\8546.jpg",
+    "gen_path": "D:\\Aditya Sakarkar\\Project\\AI_2\\New folder\\datasets\\synthetic\\ena24_lowlight_combined_balanced_v1\\images\\37b26205abd4a7ddde27e811__8546.jpg",
+    "annotations": [
+      {
+        "bbox_xyxy": [
+          1410.5491200000001,
+          504.58248000000003,
+          1701.0950400000002,
+          959.1004800000001
+        ],
+        "class_name": "American Crow",
+        "source_annotation_id": "f2d1c498-1dfa-11ea-8eb5-5cf370671a19",
+        "source_bbox_xywh": [
+          1410.5491200000001,
+          504.58248000000003,
+          290.54591999999997,
+          454.51800000000003
+        ],
+        "source_class_id": 17,
+        "yolo_class_id": 17
+      }
+    ]
+  }
+]

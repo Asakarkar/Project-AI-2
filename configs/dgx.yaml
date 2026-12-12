@@ -1,0 +1,39 @@
+runtime:
+  profile: dgx
+  device: cuda
+  workers: 8
+  distributed:
+    enabled: false
+    backend: nccl
+    world_size: 1
+
+data:
+  sample_mode: false
+  image_size: 512
+  batch_size: 32
+  pin_memory: true
+
+training:
+  epochs: 100
+  amp: true
+  precision: fp16
+
+cyclegan:
+  model:
+    generator_filters: 64
+    discriminator_filters: 64
+    residual_blocks: 9
+  training:
+    decay_start_epoch: 50
+    checkpoint_every_epochs: 5
+
+yolo:
+  device: auto
+  image_size: 640
+  batch_size: 32
+  epochs: 100
+  workers: 8
+  patience: 20
+  save_period: 5
+  close_mosaic: 10
+  amp: true

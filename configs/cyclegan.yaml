@@ -1,0 +1,22 @@
+model:
+  name: cyclegan
+  input_channels: 3
+  output_channels: 3
+  generator_filters: 64
+  discriminator_filters: 64
+  residual_blocks: 9
+  discriminator_layers: 3
+  generator_dropout: 0.0
+
+training:
+  learning_rate: 0.0002
+  beta1: 0.5
+  gan_mode: lsgan
+  lambda_adversarial: 1.0
+  lambda_cycle: 10.0
+  lambda_identity: 5.0
+  scheduler: linear
+  decay_start_epoch: 50
+  max_grad_norm: null
+  checkpoint_every_epochs: 5
+  log_every_steps: 10

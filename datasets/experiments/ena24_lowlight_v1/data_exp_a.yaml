@@ -1,0 +1,28 @@
+train: d:\Aditya Sakarkar\Project\AI_2\New folder\datasets\experiments\ena24_lowlight_v1\splits\train_real_only.txt
+val: d:\Aditya Sakarkar\Project\AI_2\New folder\datasets\experiments\ena24_lowlight_v1\splits\val_real.txt
+test: d:\Aditya Sakarkar\Project\AI_2\New folder\datasets\experiments\ena24_lowlight_v1\splits\test_real.txt
+nc: 23
+names:
+- Bird
+- Eastern Gray Squirrel
+- Eastern Chipmunk
+- Woodchuck
+- Wild Turkey
+- White_Tailed_Deer
+- Virginia Opossum
+- Eastern Cottontail
+- Human
+- Vehicle
+- Striped Skunk
+- Red Fox
+- Eastern Fox Squirrel
+- Northern Raccoon
+- Grey Fox
+- Horse
+- Dog
+- American Crow
+- Chicken
+- Domestic Cat
+- Coyote
+- Bobcat
+- American Black Bear
