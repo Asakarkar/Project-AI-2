@@ -1,0 +1,66 @@
+{
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.14.6",
+    "pytorch_version": "2.14.1+cpu",
+    "cuda_available": false,
+    "cuda_version": null,
+    "cudnn_version": null,
+    "gpu_count": 0,
+    "gpus": [],
+    "cpu_count": 12,
+    "disk_total_gb": 19.53,
+    "disk_free_gb": 8.34
+  },
+  "transfer_validation": {
+    "dependencies_ok": true,
+    "dependencies": {
+      "torch": true,
+      "cv2": true,
+      "numpy": true,
+      "PIL": true,
+      "yaml": true,
+      "matplotlib": true,
+      "pytest": true
+    },
+    "configs_present": true,
+    "processed_day_images": 654,
+    "processed_night_images": 707,
+    "processed_manifest_present": true,
+    "checkpoints_dir_present": true,
+    "outputs_dir_present": true,
+    "all_passed": true
+  },
+  "config_validation": {
+    "checks": {
+      "architecture_cyclegan": true,
+      "n_blocks_9": true,
+      "image_size_256": true,
+      "batch_size_1": true,
+      "epochs_200": true,
+      "decay_start_100": true,
+      "optimizer_adam": true,
+      "lr_0_0002": true,
+      "beta1_0_5": true,
+      "beta2_0_999": true,
+      "gan_mode_lsgan": true,
+      "cycle_a_10": true,
+      "cycle_b_10": true,
+      "identity_5": true
+    },
+    "all_passed": true
+  },
+  "gpu_validation": {
+    "executed": false,
+    "reason": "CUDA is not available in the current environment.",
+    "all_passed": false
+  },
+  "smoke_test": {
+    "executed": false,
+    "reason": "Skipped GPU performance smoke test because CUDA is unavailable on this host."
+  },
+  "ready_for_full_training": false,
+  "blocking_issues": [
+    "CUDA is not available in the current environment."
+  ]
+}
